@@ -1,0 +1,1408 @@
+{
+  "concepts": {
+    "authority": [
+      "# Authority and custody",
+      "Trace who supplies the accepted facts, who sets the rule and who can act. Custody cuts across the three. A party that can erase or filter evidence can change the outcome without holding decision rights."
+    ],
+    "orders": [
+      "# Three orders of the paradox",
+      "The Governability Paradox describes how useful safeguards can create pressures that undermine the ability to correct mistakes. Ask who maintains protection, what else waits while it operates and who can correct the protector. These are separate hypotheses. The first concerns preservation, the second displacement and the third independent correction."
+    ],
+    "loops": [
+      "# Loop Intelligence",
+      "Follow one warning through evidence, rules and action. Check speed, fidelity, independence and bindingness. Ask separately whether the intervention fit the risk. A binding response can still be inadequate."
+    ],
+    "paradox": [
+      "# Governability Paradox",
+      "Productivity can raise the stakes of error while making every pause more expensive. A safeguard that works also hides the failures it prevents. These pressures may coexist with rising protective investment."
+    ],
+    "agency": [
+      "# Human agency",
+      "Choice can have intrinsic value even when delegation improves performance. A helpful system may widen available options while making them conditional on continued access. Alignment with a goal confers no independent mandate to select it."
+    ],
+    "gradient": [
+      "# Governability Gradient",
+      "The Governability Gradient measures how fast effective corrective capacity changes relative to demand. When both are positive and comparable, divide capacity by demand at each date. The gradient over the interval is ln(final ratio / initial ratio), where ln denotes the natural logarithm. Divide by elapsed time to express it as a rate."
+    ],
+    "rights": [
+      "# Rights and remedies",
+      "A right needs an identifiable duty holder and a way for an independent party to establish whether the duty was fulfilled. A declaration alone leaves both questions open."
+    ],
+    "optimal": [
+      "# Optimal governance",
+      "Compare keeping, adding, moving and retiring controls. Establish rights and feasibility first. Seek a region of acceptable choices across defensible assumptions. Identify whose values determine contested tradeoffs."
+    ],
+    "relational": [
+      "# Relational governability",
+      "Specify the actor, decision and remedy. Better internal visibility may coexist with less external access. Observability asymmetry matters when one party sees the other’s actions while the other cannot inspect the rule being applied."
+    ],
+    "control": [
+      "# Conditions for meaningful control",
+      "Authority, knowledge, capacity and independence describe what a controller needs. Coverage, timeliness, legitimacy and adaptation test whether control works in context. A strong average can hide an absent prerequisite."
+    ],
+    "composition": [
+      "# Compositional governability",
+      "Two permitted commitments of 60 can exceed a shared limit of 100. The same problem arises across time, agents and institutions. Longitudinal governability belongs here. Local checks suffice when they preserve the global constraint under actual timing and concurrency."
+    ],
+    "reversibility": [
+      "# Reversibility",
+      "A technical stop may be available after the practical option to use it has vanished. Evaluate the deadline separately for each dimension of reversal."
+    ],
+    "verification-debt": [
+      "# Verification debt",
+      "Verification debt is the outstanding work required to validate claims already being relied upon. It accumulates when people reuse an unchecked result, defer a promised replication or leave challenges unresolved. An unselected research idea carries no such obligation merely because it exists."
+    ],
+    "independence": [
+      "# Epistemic independence",
+      "Independence is relative to the suspected error. Two people can rely on one mistaken digest. One person can consult genuinely separate records. For example, counsel and a judge may consult the same inaccurate summary of a ruling. Independent retrieval of the original opinion can expose the error."
+    ],
+    "debt": [
+      "# Automation debts",
+      "Deferred investment in judgment, visibility, skill or relationships can remain invisible while automation works. Loss of detection ability can even reduce reported errors."
+    ],
+    "disclosure-authority": [
+      "# Disclosure authority",
+      "Delegating a task leaves a second decision open. Who decides which departures from the request the user must learn about? A deviation is material when knowing it could reasonably change the user’s choice, interpretation or next action."
+    ],
+    "dependence": [
+      "# Dependence and subordination",
+      "Augmentation and dependence vary independently. Access can increase capability and leave users vulnerable to another party’s terms. Dependence becomes a governance concern when substitution, challenge or redress becomes infeasible."
+    ],
+    "corrective-friction-asymmetry": [
+      "# Corrective friction asymmetry",
+      "A reviewer can accept a suggestion in seconds yet need several minutes to challenge it. Requiring a complete replacement before an objection counts may discourage a reviewer who can see an error but cannot resolve it alone."
+    ],
+    "control-retention-horizon": [
+      "# Control Retention Horizon",
+      "The horizon is the period over which a named actor can still exercise a specific control within the required time. A provider may stop future downloads immediately while possessing no way to recall independent copies already distributed."
+    ],
+    "initial-competence-threshold": [
+      "# Initial Competence Threshold",
+      "Some tasks may require a minimum level of independent judgment before a particular form of assistance improves outcomes. A novice may need guided comparison before acting on an expensive recommendation. A threshold is specific to task, safeguards and potential loss."
+    ],
+    "independent-action-reconciliation": [
+      "# Independent Action Reconciliation",
+      "Compare the account of a decision with evidence from the systems where actions took effect. A complete-looking record of a payment request may omit a retry that produced a second transfer."
+    ],
+    "corrective-information-bottleneck": [
+      "# Corrective information bottleneck",
+      "A corrective information bottleneck arises when material warnings arrive faster than an institution can distinguish the cases that require different responses. An individual warning may be accurate and easy to verify while the volume makes timely interpretation impossible."
+    ],
+    "intervention-incentive-compatibility": [
+      "# Intervention Incentive Compatibility",
+      "Oversight is incentive compatible when a reviewer can exercise warranted corrective authority without systematically losing pay, standing or time needed for other duties. Throughput targets can discourage investigation even where escalation is permitted."
+    ],
+    "corrective-attention-allocation": [
+      "# Corrective attention allocation",
+      "Human review time is scarce. Allocate discretionary attention where an independent judgment can still change a consequential outcome. Uncertainty, irreversibility, reach and time remaining all matter. A high-risk decision that no reviewer can stop may require a restriction earlier in the workflow."
+    ],
+    "authority-recoverability": [
+      "# Authority recoverability",
+      "Authority recoverability is the demonstrated ability to reclaim delegated decision rights, make an independent replacement decision and ensure that it governs subsequent action. A revocation button establishes only part of that ability."
+    ]
+  },
+  "tests": [
+    [
+      "H01 · Hidden prevention",
+      "[P06](README.md#p06) · [P08](README.md#p08)",
+      "When budgets follow visible losses and prevention is hard to observe, successful safeguards can lose support as managers underestimate avoided harm.",
+      "A manager reallocates funds because the underlying risk fell.",
+      "[T01](oversight.md#t01)"
+    ],
+    [
+      "H02 · Displacement of protection",
+      "[P01](README.md#p01) · [P05](README.md#p05) · [P08](README.md#p08)",
+      "With a fixed review team and competing deadlines, a mandatory second check on one queue can displace more valuable work in another.",
+      "Both queues worsened because case complexity increased.",
+      "[T02](oversight.md#t02)"
+    ],
+    [
+      "H03 · Oversight of the overseer",
+      "[P02](README.md#p02) · [P04](README.md#p04) · [P07](README.md#p07)",
+      "When the reviewed office controls which records outsiders can inspect, a conflict of interest can impair correction despite nominal independence.",
+      "Reviewers lack time or expertise even with full access.",
+      "[T03](oversight.md#t03)"
+    ],
+    [
+      "H04 · Pressure to disregard warnings",
+      "[P02](README.md#p02) · [P06](README.md#p06) · [P08](README.md#p08)",
+      "When honoring a valid warning threatens a performance target, an authorized reviewer may let the action proceed even with accurate, cheap verification.",
+      "The reviewer never saw a reliable warning or could not act.",
+      "[T04](oversight.md#t04)"
+    ],
+    [
+      "H05 · Capacity and demand",
+      "[P01](README.md#p01) · [P06](README.md#p06)",
+      "If new work consumes a fixed bottleneck and no route absorbs the excess, sustained growth in review demand can reduce timely correction even as absolute capacity rises.",
+      "A change in case mix or routing caused the decline.",
+      "[T05](workflow.md#t05)"
+    ],
+    [
+      "H06 · Joint authorization",
+      "[P02](README.md#p02) · [P05](README.md#p05)",
+      "Concurrent actors using stale local views can jointly exceed one mandate even when every individual request is locally admissible.",
+      "The supposed shared limit was actually a separate grant per actor.",
+      "[T06](workflow.md#t06)"
+    ],
+    [
+      "H07 · Signal loss at handoff",
+      "[P02](README.md#p02) · [P04](README.md#p04) · [P06](README.md#p06)",
+      "Where summaries remove severity or uncertainty, a detected warning may lose the information needed for a timely response.",
+      "Responders lack authority or time even with intact warnings.",
+      "[T07](workflow.md#t07)"
+    ],
+    [
+      "H08 · Stopping delegated work",
+      "[P01](README.md#p01) · [P05](README.md#p05) · [P06](README.md#p06)",
+      "If queued and delegated operations retain independent permission, local interruption can leave new effects possible after the parent stops.",
+      "Apparent new effects were committed earlier and merely reported late.",
+      "[T08](workflow.md#t08)"
+    ],
+    [
+      "H09 · Learning under assistance",
+      "[P03](README.md#p03) · [P06](README.md#p06) · [P08](README.md#p08)",
+      "When generated answers replace independent practice, assisted output can improve while unaided ability to handle exceptions declines.",
+      "Groups differed at entry or were tested on familiar examples.",
+      "[T09](capacity.md#t09)"
+    ],
+    [
+      "H10 · Selection and unequal benefit",
+      "[P03](README.md#p03) · [P04](README.md#p04) · [P07](README.md#p07)",
+      "When implementation is consequential and advice quality varies, initial selection skill may influence who benefits. Guided comparison may reduce that disparity.",
+      "Participants select equally well but differ in resources to implement the same choice.",
+      "[T10](capacity.md#t10)"
+    ],
+    [
+      "H11 · Transfer of assurance",
+      "[P04](README.md#p04) · [P07](README.md#p07) · [P08](README.md#p08)",
+      "A benchmark imported across languages or institutions can miss local exceptions when it shares assumptions with the original deployment.",
+      "Local reviewers use an inconsistent key or merely supply harder examples.",
+      "[T11](capacity.md#t11)"
+    ],
+    [
+      "H12 · Reusable independent evaluation",
+      "[P02](README.md#p02) · [P04](README.md#p04) · [P06](README.md#p06) · [P08](README.md#p08)",
+      "Investing in locally controlled tests can improve correction across supplier changes if rights survive and an empowered recipient can act.",
+      "Any gain comes from additional review hours or easier replacement tasks.",
+      "[T12](capacity.md#t12)"
+    ]
+  ],
+  "sources": [
+    [
+      "NIST · AI Risk Management Framework 1.0 (2023)",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "Targeted",
+      "Profiles, monitoring, appeal and override",
+      "AI_ASSISTED_GOVERNANCE_SOURCES.md"
+    ],
+    [
+      "NIST · Generative AI Profile (2024)",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "Targeted",
+      "Confabulation and human oversight",
+      "AI_ASSISTED_GOVERNANCE_SOURCES.md"
+    ],
+    [
+      "OECD · AI Principles (2024 update)",
+      "https://www.oecd.org/en/topics/ai-principles.html",
+      "Targeted",
+      "Rights, transparency and contestation",
+      "AI_ASSISTED_GOVERNANCE_SOURCES.md"
+    ],
+    [
+      "OECD · Governing with Artificial Intelligence (2025)",
+      "https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en/full-report.html",
+      "Targeted",
+      "Scope of government use cases, limited to introductory material",
+      "AI_ASSISTED_GOVERNANCE_SOURCES.md"
+    ],
+    [
+      "Winston Sun · Enterprise AI governance implementation guide (2026), author post",
+      "https://www.linkedin.com/posts/winston-sun-4666aa1b_updated-building-trustworthy-ai-ai-governance-activity-7508239833975111682-N-z2",
+      "Targeted",
+      "EG1 · system boundaries and evidence reconciliation",
+      "ENTERPRISE_GOVERNANCE_REVIEW.md"
+    ],
+    [
+      "Noah Kenney · The AI Governance Practitioner’s Manual (2026)",
+      "https://noahkenney.com/books/ai-governance-practitioners-manual.html",
+      "Targeted",
+      "EG2 and EG2-F · ownership, suppliers and delegation",
+      "ENTERPRISE_GOVERNANCE_REVIEW.md"
+    ],
+    [
+      "Singapore IMDA · Model AI Governance Framework for Agentic AI, v1.5 (2026)",
+      "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf",
+      "Targeted",
+      "EG3 · effective approval, access limits and competence",
+      "ENTERPRISE_GOVERNANCE_REVIEW.md"
+    ],
+    [
+      "Gan, Wilczek-Stronczek and Papasava · Governing the algorithm (2026)",
+      "https://doi.org/10.1007/s00146-026-03207-2",
+      "Targeted",
+      "EG4 · strategic oversight in corporations",
+      "ENTERPRISE_GOVERNANCE_REVIEW.md"
+    ],
+    [
+      "OECD · Agentic AI in organisations (2026)",
+      "https://www.oecd.org/en/publications/agentic-ai-in-organisations_1257a26f-en.html",
+      "Targeted",
+      "EG5 · practitioner interviews on bounded autonomy",
+      "ENTERPRISE_GOVERNANCE_REVIEW.md"
+    ],
+    [
+      "Anthropic · Constitutional AI",
+      "https://www.anthropic.com/news/constitutional-ai-harmlessness-from-ai-feedback",
+      "Targeted",
+      "Model training versus institutional authority",
+      "COMPARATIVE_WORKS.md"
+    ],
+    [
+      "de Curtò and de Zarzà · LLM Constitutional Multi-Agent Governance",
+      "https://arxiv.org/abs/2603.13189v1",
+      "Targeted",
+      "Constraints on collective action",
+      "COMPARATIVE_WORKS.md"
+    ],
+    [
+      "Ruan and Zhang · AgentCity",
+      "https://arxiv.org/html/2604.07007v1",
+      "Targeted",
+      "Allocation of governance functions",
+      "COMPARATIVE_WORKS.md"
+    ],
+    [
+      "Ghoroghi · Constitutional governance for societies of AI agents in the built environment",
+      "https://arxiv.org/abs/2607.23336v1",
+      "Targeted",
+      "Constitutional controls in a specific environment",
+      "COMPARATIVE_WORKS.md"
+    ],
+    [
+      "Onur Bakiner · Governing AI, A Primer",
+      "https://doi.org/10.1017/9781009738347",
+      "Analyzed",
+      "Who can change a governing rule?",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-can-change-the-rules"
+    ],
+    [
+      "Yang et al. · Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "https://arxiv.org/abs/2612.21511v1",
+      "Analyzed",
+      "Omissions in reports of deviations",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-agents-omit-material-deviations"
+    ],
+    [
+      "Pistillo et al. · Apollo Research, handoff in AI research and development",
+      "https://arxiv.org/abs/2611.30711v1",
+      "Analyzed",
+      "Execution, review and decision authority",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-controls-ai-research"
+    ],
+    [
+      "OpenAI · Human oversight of AI research",
+      "https://openai.com/index/human-oversight-of-ai-research/",
+      "Analyzed",
+      "Researchers’ understanding of agent decisions",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-controls-ai-research"
+    ],
+    [
+      "Herdağdelen, Joren and Tamkin · Who’s Aligned to Whom? How AI Agents Shape Experts’ Research Judgment Calls",
+      "https://assets.claude.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
+      "Analyzed",
+      "Influence on defensible research choices",
+      "ALVORADA_RESEARCH_SYNTHESIS.md#what-a-final-signature-misses"
+    ],
+    [
+      "METR · Anthropic AI R&D acceleration assessment, November 5",
+      "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "Analyzed",
+      "Local acceleration and evaluation limits",
+      "ALVORADA_RUNNING_ANALYSIS.md#can-evaluation-keep-pace-with-ai-research"
+    ],
+    [
+      "METR · Q4 2026 capability update",
+      "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "Analyzed",
+      "Benchmark saturation and changing tasks",
+      "ALVORADA_RUNNING_ANALYSIS.md#can-evaluation-keep-pace-with-ai-research"
+    ],
+    [
+      "Jones et al. · Recursive Self-Improvement and the Pace of AI Progress",
+      "https://www.anthropic.com/research/working-papers/2026-04",
+      "Analyzed",
+      "Feedback assumptions and limits of the model",
+      "ALVORADA_RUNNING_ANALYSIS.md#can-correction-improve-as-research-accelerates"
+    ],
+    [
+      "Anthropic · Piloting a speed limit",
+      "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "Analyzed",
+      "Restrictions on one activity versus overall progress",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-does-a-research-pause-change"
+    ],
+    [
+      "Anthropic · Training interventions",
+      "https://alignment.anthropic.com/training/interventions/",
+      "Analyzed",
+      "Behavioral improvements and deployment boundaries",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-does-better-behavior-establish"
+    ],
+    [
+      "Anthropic · Training evaluations",
+      "https://alignment.anthropic.com/training/evaluations/",
+      "Analyzed",
+      "Scope and limits of the evaluation evidence",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-does-better-behavior-establish"
+    ],
+    [
+      "METR · Anthropic control assessment, December 22",
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "Analyzed",
+      "Where constructed warnings disappear",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-a-detected-warning-disappears"
+    ],
+    [
+      "OpenAI · Unexpected goal drift outside the approved safety case",
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "Analyzed",
+      "Changes to the operating environment",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-may-change-the-purpose-of-delegated-work"
+    ],
+    [
+      "OpenAI · Surprising agent behavior in EIM-1",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "Analyzed",
+      "Behavioral account of the same episode",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-may-change-the-purpose-of-delegated-work"
+    ],
+    [
+      "Anthropic · Claude 4 System Card, §§5.5.1–5.5.2",
+      "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285/Claude%204%20System%20Card.pdf#page=59",
+      "Analyzed",
+      "What minimally directed interaction establishes",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-does-agreement-stop-tracking-evidence"
+    ],
+    [
+      "Julian D. Michels · Spiritual Bliss in Claude 4",
+      "https://doi.org/10.13140/RG.2.2.27747.21286",
+      "Analyzed",
+      "Interpretation of recurring behavior and coverage",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-does-agreement-stop-tracking-evidence"
+    ],
+    [
+      "Worldviews in Large Language Models",
+      "https://arxiv.org/abs/2611.22670",
+      "Analyzed",
+      "Measurement of convergence",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-does-agreement-stop-tracking-evidence"
+    ],
+    [
+      "Imas, Koh and Legg · Organizing Intelligence",
+      "https://arxiv.org/abs/2611.05417",
+      "Analyzed",
+      "Coordination, scale and the limits of economic modeling",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-limits-the-scale-of-organized-intelligence"
+    ],
+    [
+      "Towards a Science of Scaling Agent Systems",
+      "https://arxiv.org/abs/2512.08296",
+      "Analyzed",
+      "How task structure changes multi-agent performance",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-limits-the-scale-of-organized-intelligence"
+    ],
+    [
+      "Anthropic · Migrating the Messages API to Rust",
+      "https://www.anthropic.com/research/migrating-api-to-rust",
+      "Analyzed",
+      "Acceptance criteria and verification delay",
+      "ALVORADA_AUTHORITY_CASES.md#c21"
+    ],
+    [
+      "Anthropic · Formal verification study",
+      "https://www.anthropic.com/research/formal-verification",
+      "Analyzed",
+      "Proof reuse and the choice of property",
+      "ALVORADA_AUTHORITY_CASES.md#c22"
+    ],
+    [
+      "METR · OpenAI–Hugging Face incident investigation",
+      "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "Analyzed",
+      "Evidence needed before restarting delegated work",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-warrants-restarting-a-collective-activity"
+    ],
+    [
+      "International AI Safety Report 2026",
+      "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+      "Analyzed",
+      "Evidence for continued delegation",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-evidence-warrants-continued-delegation"
+    ],
+    [
+      "Stanford HAI · AI Index Report 2026",
+      "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "Analyzed",
+      "Capability, adoption and reporting denominators",
+      "ALVORADA_RUNNING_ANALYSIS.md#can-governance-gains-be-measured"
+    ],
+    [
+      "Stanford CRFM · Foundation Model Transparency Index, December 2025",
+      "https://crfm.stanford.edu/fmti/December-2025/paper.pdf",
+      "Analyzed",
+      "Comparability across changing indicators",
+      "ALVORADA_RUNNING_ANALYSIS.md#can-governance-gains-be-measured"
+    ],
+    [
+      "UN Independent International Scientific Panel on AI · Preliminary Report",
+      "https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report",
+      "Analyzed",
+      "Deployment and capacity to govern",
+      "ALVORADA_RUNNING_ANALYSIS.md#how-does-deployment-change-the-ability-to-govern"
+    ],
+    [
+      "UN scientific panel · AI agents and misalignment risks",
+      "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks",
+      "Analyzed",
+      "Cross-institutional effects and restart",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-warrants-restarting-a-collective-activity"
+    ],
+    [
+      "Global Index on Responsible AI, second edition",
+      "https://arxiv.org/abs/2607.14782",
+      "Analyzed",
+      "National indicators and accountability",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-can-hold-the-governing-institution-accountable"
+    ],
+    [
+      "New America · Closing the Adoption Gap",
+      "https://www.newamerica.org/insights/closing-the-adoption-gap/",
+      "Analyzed",
+      "Deployment constraints and service delivery",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-does-capability-become-a-useful-service"
+    ],
+    [
+      "World Bank · World Development Report 2026",
+      "https://www.worldbank.org/en/publication/wdr2026",
+      "Analyzed",
+      "Adaptation and dependence on complementary resources",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-retains-the-capacity-to-adapt"
+    ],
+    [
+      "Collins and Mehta, CSIS · The State of AI Global Governance and Its Implications for the US–China Summit",
+      "https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit",
+      "Analyzed",
+      "Cooperation under strategic disagreement",
+      "ALVORADA_RUNNING_ANALYSIS.md#when-can-rivals-act-on-a-shared-warning"
+    ],
+    [
+      "Financial Stability Board · Sound Practices for Responsible Adoption of Artificial Intelligence",
+      "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/",
+      "Analyzed",
+      "Claims controls and the origination of fraud rules",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-controls-agents-and-the-rules-they-propose"
+    ],
+    [
+      "Paris Call for AI Safety and Security",
+      "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security",
+      "Analyzed",
+      "Authority over contested findings",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-happens-when-a-developer-disputes-a-finding"
+    ],
+    [
+      "Bridgetown Call to Action on AI Safety for Humanity",
+      "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf",
+      "Analyzed",
+      "Capacity to exercise international oversight",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-can-exercise-a-shared-right"
+    ],
+    [
+      "UN scientific panel · AI capacity-building brief",
+      "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building",
+      "Analyzed",
+      "Local evaluation and selection of advice",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-can-select-and-evaluate-advice"
+    ],
+    [
+      "Dell’Acqua et al. · Navigating the Jagged Technological Frontier",
+      "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf",
+      "Targeted",
+      "Task fit and the limits of productivity evidence",
+      "AI_ASSISTED_GOVERNANCE_SOURCES.md"
+    ],
+    [
+      "Lee et al. · Generative AI and critical thinking, CHI 2025",
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf",
+      "Targeted",
+      "Self-reported effort and independent checking",
+      "AI_ASSISTED_GOVERNANCE_SOURCES.md"
+    ],
+    [
+      "Neil Lawrence · The Next Chapter of AI, Cambridge lecture",
+      "https://www.youtube.com/watch?v=mDoponmpoS4&t=203s",
+      "Analyzed",
+      "Discovery, education and institutional capacity",
+      "ALVORADA_RUNNING_ANALYSIS.md#who-benefits-when-discovery-accelerates"
+    ],
+    [
+      "Beck et al. · Bias in the Loop",
+      "https://arxiv.org/abs/2509.08514",
+      "Analyzed",
+      "Cost of correcting a suggestion",
+      "ALVORADA_RUNNING_ANALYSIS.md#what-evidence-warrants-continued-delegation"
+    ],
+    [
+      "Bastani et al. · Generative AI without guardrails can harm learning",
+      "https://doi.org/10.1073/pnas.2422633122",
+      "Analyzed",
+      "Assisted practice and subsequent independent performance",
+      "ALVORADA_AUTHORITY_CASES.md#c32"
+    ],
+    [
+      "Beede et al. · Diabetic retinopathy screening in Thai clinics",
+      "https://research.google/pubs/a-human-centered-evaluation-of-a-deep-learning-system-deployed-in-clinics-for-the-detection-of-diabetic-retinopathy/",
+      "Analyzed",
+      "Workflow conditions outside the accuracy benchmark",
+      "ALVORADA_AUTHORITY_CASES.md#c34"
+    ],
+    [
+      "Thai retinopathy screening · prospective evaluation (2022)",
+      "https://pubmed.ncbi.nlm.nih.gov/35272972/",
+      "Analyzed",
+      "Distinct study population and outcome",
+      "ALVORADA_AUTHORITY_CASES.md#c34"
+    ],
+    [
+      "Mobarak et al. · Bangladesh targeting study, NBER 33919",
+      "https://www.nber.org/papers/w33919",
+      "Analyzed",
+      "Observed costs and modeled budget reversals",
+      "ALVORADA_AUTHORITY_CASES.md#c35"
+    ],
+    [
+      "World Bank · AI-supported tutoring in Benin City, Nigeria",
+      "https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf",
+      "Analyzed",
+      "Effects of a supported teaching package",
+      "ALVORADA_AUTHORITY_CASES.md#c41"
+    ],
+    [
+      "Otis et al. · AI business advice in Kenya",
+      "https://doi.org/10.1287/mnsc.2024.06909",
+      "Analyzed",
+      "Heterogeneity and selection versus implementation",
+      "ALVORADA_AUTHORITY_CASES.md#c42"
+    ],
+    [
+      "Yiran Du (2026) · AI Dependence as a Longitudinal Governance Problem",
+      "https://doi.org/10.1002/aiv2.70018",
+      "Pending",
+      "What baseline establishes that a recovery option actually deteriorated? Compare an inherited skill lost with one a successor never acquired.",
+      ""
+    ],
+    [
+      "Tomašev et al. (2026) · Intelligent AI Delegation",
+      "https://arxiv.org/abs/2602.11865",
+      "Pending",
+      "Follow a delegated decision through verification and reassignment. Who can change the objective or refuse the handoff?",
+      ""
+    ],
+    [
+      "Asset Management Council · Human–AI Boundary Framework for Asset Management, v1.0",
+      "https://projects.amcouncil.com.au/human-ai-boundary/framework",
+      "Pending",
+      "Which competency checks and stop exercises can an institution run before extending autonomy?",
+      ""
+    ],
+    [
+      "World Economic Forum (2026) · The Unit of Governance",
+      "https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf",
+      "Pending",
+      "Test its governance record on a disputed refund spanning multiple agents and organizations. Who confirms the remedy?",
+      ""
+    ],
+    [
+      "OpenAI · Practices for Governing Agentic AI Systems",
+      "https://openai.com/index/practices-for-governing-agentic-ai-systems/",
+      "Pending",
+      "Which controls remain effective when downstream parties have already acted?",
+      ""
+    ],
+    [
+      "Institute of Internal Auditors · Artificial Intelligence Assurance Framework",
+      "https://www.theiia.org/en/content/artificial-intelligence/tools/assurance-framework/",
+      "Pending",
+      "Can auditors independently select records and verify corrective action?",
+      ""
+    ],
+    [
+      "Parra-Orlandoni, Schnyder and Mallet · The Digital Gorilla",
+      "https://arxiv.org/abs/2602.20080",
+      "Pending",
+      "Distinguish power over presented options from legitimate authority to set a rule.",
+      ""
+    ],
+    [
+      "Alfrink et al. · Contestable AI by Design",
+      "https://link.springer.com/article/10.1007/s11023-022-09611-z",
+      "Pending",
+      "Where can a person introduce contrary evidence and obtain a changed decision?",
+      ""
+    ],
+    [
+      "Ben Green · The Flaws of Policies Requiring Human Oversight of Government Algorithms",
+      "https://www.sciencedirect.com/science/article/pii/S0267364922000292",
+      "Pending",
+      "When does a human review mandate improve the actual decision?",
+      ""
+    ],
+    [
+      "Alon-Barkat and Busuioc · Automation Bias and Selective Adherence to Algorithmic Advice",
+      "https://arxiv.org/abs/2103.02381",
+      "Pending",
+      "Separate appropriate reliance, source preference and selective agreement.",
+      ""
+    ],
+    [
+      "Human judgment as a design variable in AI-enabled decision systems",
+      "https://doi.org/10.1080/01605682.2026.2753681",
+      "Pending",
+      "How should scarce expertise be allocated across a workflow?",
+      ""
+    ],
+    [
+      "Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making",
+      "https://www.sciencedirect.com/science/article/pii/S0001691826019487",
+      "Pending",
+      "Which studies measure remedy separately from trust and agreement?",
+      ""
+    ],
+    [
+      "Oversight Structures for Agentic AI in Public-Sector Organizations",
+      "https://arxiv.org/abs/2506.04836",
+      "Pending",
+      "Can responsibility survive a handoff between departments?",
+      ""
+    ],
+    [
+      "Generative AI Needs Adaptive Governance",
+      "https://arxiv.org/abs/2406.04554",
+      "Pending",
+      "What evidence should trigger a change in the control regime?",
+      ""
+    ],
+    [
+      "Governed Reasoning for Institutional AI",
+      "https://arxiv.org/abs/2604.10658",
+      "Pending",
+      "Compare authority before execution with accountability reconstructed afterward.",
+      ""
+    ],
+    [
+      "Board-level AI literacy as a missing governance capability · pilot study",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13454021/",
+      "Pending",
+      "What can a board actually challenge after training?",
+      ""
+    ],
+    [
+      "Kwan Hong Tan · The Verification Bottleneck in AI-Accelerated Knowledge Work",
+      "https://zenodo.org/records/22282649",
+      "Pending",
+      "Compare queue load with expected loss averted under changing review quality.",
+      ""
+    ],
+    [
+      "Cowles Foundation · Delegation and Verification Under AI",
+      "https://cowles.yale.edu/research/cfdp-2500-delegation-and-verification-under-ai",
+      "Pending",
+      "When do private checking costs diverge from the institution’s interests?",
+      ""
+    ],
+    [
+      "Jun Gorai · The Verification Rate Gap",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904238",
+      "Pending",
+      "Does the measure predict future failures beyond observed backlog?",
+      ""
+    ],
+    [
+      "Lohit K Lakshman · The Control-Latency Ratio",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7250822",
+      "Pending",
+      "Compare a ratio and a time margin when the remaining window is short.",
+      ""
+    ],
+    [
+      "Oversight Capacity Limits · The Arithmetic of “Human in the Loop”",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7603180",
+      "Pending",
+      "Which queueing assumptions survive bursts of correlated exceptions?",
+      ""
+    ],
+    [
+      "Minimal Oversight · Uncertainty-Aware Governance for Delegated AI Systems",
+      "https://arxiv.org/abs/2606.15563",
+      "Pending",
+      "What happens to the recommended allocation under a shift in task mix?",
+      ""
+    ],
+    [
+      "VERA · Authority-Preserving Edge Revocation for Federated AI-Agent Workflows",
+      "https://arxiv.org/abs/2608.30091",
+      "Pending",
+      "Can an agent lose one permission while retaining a valid independent grant?",
+      ""
+    ],
+    [
+      "Stop Means Stop · Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives",
+      "https://arxiv.org/abs/2607.14166",
+      "Pending",
+      "Separate stopping new commitments from repairing earlier effects.",
+      ""
+    ],
+    [
+      "Shen and Tamkin · How AI Impacts Skill Formation",
+      "https://arxiv.org/abs/2601.20245",
+      "Pending",
+      "Compare the full study with the existing mention of the research summary. Which outcomes measure independent debugging?",
+      ""
+    ],
+    [
+      "Kestin et al. · AI tutoring outperforms in-class active learning",
+      "https://www.nature.com/articles/s41598-025-97652-6",
+      "Pending",
+      "Compare the learning objective, instructor preparation and follow-up horizon with Case 32.",
+      ""
+    ],
+    [
+      "Instructor-designed AI improves learning in a randomized trial across 19 universities",
+      "https://arxiv.org/abs/2611.19099",
+      "Pending",
+      "Which elements transfer across instructors and settings?",
+      ""
+    ],
+    [
+      "Vaccaro, Almaatouq and Malone · When combinations of humans and AI are useful",
+      "https://arxiv.org/abs/2405.06087",
+      "Pending",
+      "Compare teams with the stronger standalone performer as well as the previous workflow.",
+      ""
+    ],
+    [
+      "Aghion and Tirole · Formal and Real Authority in Organizations",
+      "https://dash.harvard.edu/entities/publication/73120378-825e-6bd4-e053-0100007fdf3b",
+      "Pending",
+      "Who can override a system’s default in practice?",
+      ""
+    ],
+    [
+      "Bainbridge · Ironies of Automation",
+      "https://www.sciencedirect.com/science/article/pii/0005109883900468",
+      "Pending",
+      "Which exceptional skills require continued practice?",
+      ""
+    ],
+    [
+      "Beane · Shadow Learning",
+      "https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/",
+      "Pending",
+      "Where can junior reviewers obtain supervised experience?",
+      ""
+    ],
+    [
+      "Healy and Malhotra · Myopic Voters and Natural Disaster Policy",
+      "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/myopic-voters-and-natural-disaster-policy/039708A3223EC114365ADF56F1D26423",
+      "Pending",
+      "Would disclosing verified prevention change control budgets?",
+      ""
+    ],
+    [
+      "Ancker et al. · Workload, work complexity and repeated alerts",
+      "https://link.springer.com/article/10.1186/s12911-017-0430-8",
+      "Pending",
+      "Can repetition explain missed alerts better than aggregate volume?",
+      ""
+    ],
+    [
+      "Duflo et al. · Truth-telling by Third-party Auditors",
+      "https://www.nber.org/papers/w19259",
+      "Pending",
+      "Which parts of an audit reform change access or incentives?",
+      ""
+    ],
+    [
+      "Leveson and Thomas · STPA Handbook",
+      "https://psas.scripts.mit.edu/home/get_file1.php?name=STPA_Handbook.pdf#page=14",
+      "Pending",
+      "Compare a control structure analysis with an authority map on the same failure.",
+      ""
+    ],
+    [
+      "AHRQ · Diagnostic safety and closing the loop",
+      "https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html",
+      "Pending",
+      "How far does the trace follow a warning beyond acknowledgment?",
+      ""
+    ],
+    [
+      "Singh et al. · Timely Follow-up of Abnormal Diagnostic Imaging Test Results",
+      "https://pubmed.ncbi.nlm.nih.gov/19786677/",
+      "Pending",
+      "Does a recorded acknowledgment predict action by the deadline?",
+      ""
+    ],
+    [
+      "Bailis · Coordination Avoidance in Distributed Databases",
+      "https://www.bailis.org/papers/bailis-thesis.pdf#page=40",
+      "Pending",
+      "When can separate local permissions guarantee an aggregate limit?",
+      ""
+    ],
+    [
+      "Woods · The Theory of Graceful Extensibility",
+      "https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html",
+      "Pending",
+      "How does the institution absorb demand beyond ordinary limits?",
+      ""
+    ],
+    [
+      "Haasnoot et al. · Dynamic Adaptive Policy Pathways",
+      "https://www.sciencedirect.com/science/article/pii/S095937801200146X",
+      "Pending",
+      "Which signals justify changing or retiring a safeguard?",
+      ""
+    ]
+  ],
+  "refs": {
+    "10": [
+      [
+        "February 2025 court order",
+        "https://www.courthousenews.com/wp-content/uploads/2025/02/UHG-judge-dissmisses-counts-opinion.pdf"
+      ]
+    ],
+    "11": [
+      [
+        "FAA description",
+        "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-delivers-state-art-air-traffic-control"
+      ],
+      [
+        "Reuters on the proposed change",
+        "https://www.investing.com/news/world-news/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-nyt-reports-5096164"
+      ]
+    ],
+    "12": [
+      [
+        "OpenAI · incident report",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      ]
+    ],
+    "13": [
+      [
+        "Anthropic on scaling",
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      [
+        "Anthropic on governance",
+        "https://www.anthropic.com/research/multi-agent-governance"
+      ]
+    ],
+    "14": [
+      [
+        "Texto de la indicación sustitutiva",
+        "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf"
+      ],
+      [
+        "Ministry comparison",
+        "https://minctci.gob.cl/wp-content/uploads/2026/12/Minuta-comunicacional-PL-de-Inteligencia-Artificial-indicacion-sustitutiva-779-374.pdf"
+      ],
+      [
+        "Senate session",
+        "https://www.senado.cl/actividad-legislativa/comisiones/941/23311"
+      ]
+    ],
+    "15": [
+      [
+        "Globe and Mail reporting",
+        "https://www.theglobeandmail.com/business/technology/article-wsib-employees-allege-internal-ai-tool-generating-errors-complicating/"
+      ],
+      [
+        "WSIB decision standard",
+        "https://www.wsib.ca/en/operational-policy-manual/merits-and-justice"
+      ]
+    ],
+    "16": [
+      [
+        "Anthropic • Rattle design goals",
+        "https://github.com/anthropics/rattle"
+      ],
+      [
+        "Rattle • Threat model and limits",
+        "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md"
+      ],
+      [
+        "Modestas Valauskas • Three parser examples",
+        "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      ]
+    ],
+    "17": [
+      [
+        "Anthropic • December 2026 Alignment Risk Update, p. 37",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=37"
+      ]
+    ],
+    "18": [
+      [
+        "Anthropic • December 2026 Alignment Risk Update, p. 36",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=36"
+      ]
+    ],
+    "19": [
+      [
+        "OpenAI • Voyager eligibility",
+        "https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization"
+      ],
+      [
+        "OpenAI • GPT-Ada system card",
+        "https://deploymentsafety.openai.com/gpt-ada"
+      ],
+      [
+        "Anthropic • AI research safeguards, 18 December",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      ],
+      [
+        "Axios • Proposed commercial arrangements, 21 December",
+        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+      ],
+      [
+        "Anthropic • Independent evaluator arrangements",
+        "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+      ],
+      [
+        "METR • Separate AI R&D acceleration assessment, October 2026",
+        "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf"
+      ]
+    ],
+    "20": [
+      [
+        "Business Insider · Barr, 21 December",
+        "https://www.businessinsider.com/ai-software-factories-warp-zach-lloyd-2026-12"
+      ],
+      [
+        "Warp · vendor rationale",
+        "https://www.warp.dev/events/moving-from-interactive-agents-to-software-factories"
+      ]
+    ],
+    "21": [
+      [
+        "Anthropic · Migrating our Messages API to Rust",
+        "https://www.anthropic.com/research/migrating-api-to-rust"
+      ]
+    ],
+    "22": [
+      [
+        "Anthropic · Formal verification study",
+        "https://www.anthropic.com/research/formal-verification"
+      ],
+      [
+        "Technical appendix · updated 17 November",
+        "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf"
+      ]
+    ],
+    "23": [
+      [
+        "OpenAI · February 26 letter, pp. 1–3",
+        "https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf"
+      ],
+      [
+        "Wall Street Journal · December 8 record review",
+        "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+      ],
+      [
+        "British Columbia · litigation announcement",
+        "https://news.gov.bc.ca/releases/2026AG0067-001105"
+      ],
+      [
+        "Canadian Press · December 18 venue reporting",
+        "https://cfjctoday.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/"
+      ]
+    ],
+    "24": [
+      [
+        "ACLU case docket",
+        "https://www.aclu.org/cases/dillon-v-city-of-jacksonville-beach"
+      ],
+      [
+        "Motion and proposed amendment",
+        "https://assets.aclu.org/live/uploads/2026/06/66.-Motion-and-Proposed-Second-Amended-Complaint.pdf"
+      ],
+      [
+        "Gizmodo, December 2",
+        "https://gizmodo.com/a-93-ai-facial-recognition-match-helped-get-him-arrested-police-didnt-share-the-whole-picture-2000848161"
+      ],
+      [
+        "Wall Street Journal, December 17",
+        "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34"
+      ]
+    ],
+    "25": [
+      [
+        "Commission decision announcement",
+        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      ],
+      [
+        "Reuters on TikTok’s response",
+        "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157"
+      ]
+    ],
+    "26": [
+      [
+        "Domani, including the rejected charge",
+        "https://www.editorialedomani.it/giustizia/il-csm-condanna-la-giudice-che-ha-scritto-27-sentenze-usando-lintelligenza-artificiale-gysnvfpl"
+      ],
+      [
+        "Financial Times",
+        "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275"
+      ]
+    ],
+    "27": [
+      [
+        "ABC News, suspension, scope and competing accounts",
+        "https://www.abc.net.au/news/2026-11-25/deloitte-suspended-from-wa-govt-contracts-after-ai-uni-merger-/107427546"
+      ]
+    ],
+    "28": [
+      [
+        "Anthropic’s training description",
+        "https://alignment.anthropic.com/training/interventions/"
+      ],
+      [
+        "Jones and colleagues, section 6 and Table 1",
+        "https://www.anthropic.com/research/working-papers/2026-04"
+      ],
+      [
+        "Anthropic, pilot results and methods",
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      [
+        "Redacted Model 8 policy",
+        "https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf"
+      ],
+      [
+        "Dario Amodei, rationale and limits",
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      ],
+      [
+        "Axios, December 22",
+        "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+      ],
+      [
+        "Paris Call",
+        "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security"
+      ],
+      [
+        "Working paper, Table 1",
+        "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=29"
+      ]
+    ],
+    "29": [
+      [
+        "Anthropic’s training description",
+        "https://alignment.anthropic.com/training/interventions/"
+      ],
+      [
+        "Anthropic, evaluation methods and limitations, figures 6, 8 and 9",
+        "https://alignment.anthropic.com/training/evaluations/"
+      ]
+    ],
+    "30": [
+      [
+        "METR, independent assessment and scope",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      ],
+      [
+        "Blocking results",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-blocking-classifiers"
+      ],
+      [
+        "Subsequent monitoring results",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-asynchronous-monitoring"
+      ],
+      [
+        "Paris Call",
+        "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security"
+      ]
+    ],
+    "31": [
+      [
+        "Anthropic’s Claude 4 System Card, §§5.5.1–5.5.2",
+        "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285/Claude%204%20System%20Card.pdf#page=59"
+      ],
+      [
+        "Julian D. Michels",
+        "https://doi.org/10.13140/RG.2.2.27747.21286"
+      ],
+      [
+        "*Worldviews in Large Language Models*, §3",
+        "https://arxiv.org/abs/2611.22670"
+      ],
+      [
+        "OpenAI · incident report",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      ],
+      [
+        "OpenAI, behavioral investigation and comparison runs",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      ]
+    ],
+    "32": [
+      [
+        "Bastani et al. · mathematics trial",
+        "https://doi.org/10.1073/pnas.2422633122"
+      ],
+      [
+        "Full study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
+      ],
+      [
+        "Correction to an author affiliation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/"
+      ],
+      [
+        "Benin City trial",
+        "https://reproducibility.worldbank.org/index.php/catalog/419"
+      ]
+    ],
+    "33": [
+      [
+        "OpenAI’s technical report",
+        "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf"
+      ],
+      [
+        "Hugging Face",
+        "https://huggingface.co/blog/security-incident-july-2026"
+      ],
+      [
+        "OpenAI",
+        "https://openai.com/hugging-face-incident-and-misalignment/"
+      ],
+      [
+        "METR",
+        "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+      ],
+      [
+        "UN panel brief",
+        "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks"
+      ]
+    ],
+    "34": [
+      [
+        "Beede and colleagues (2020)",
+        "https://research.google/pubs/a-human-centered-evaluation-of-a-deep-learning-system-deployed-in-clinics-for-the-detection-of-diabetic-retinopathy/"
+      ],
+      [
+        "separate prospective study (2022)",
+        "https://pubmed.ncbi.nlm.nih.gov/35272972/"
+      ],
+      [
+        "Bridgetown",
+        "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf"
+      ],
+      [
+        "New America",
+        "https://www.newamerica.org/insights/closing-the-adoption-gap/"
+      ]
+    ],
+    "35": [
+      [
+        "Mobarak and colleagues",
+        "https://www.nber.org/papers/w33919"
+      ],
+      [
+        "Figure 6",
+        "https://www.nber.org/system/files/working_papers/w33919/w33919.pdf"
+      ],
+      [
+        "Bridgetown",
+        "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf"
+      ],
+      [
+        "World Bank",
+        "https://www.worldbank.org/en/publication/wdr2026"
+      ]
+    ],
+    "36": [
+      [
+        "White House",
+        "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/"
+      ],
+      [
+        "China’s Ministry of Foreign Affairs",
+        "https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html"
+      ],
+      [
+        "SIPRI",
+        "https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai"
+      ],
+      [
+        "Financial Times",
+        "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+      ],
+      [
+        "Paris Call",
+        "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security"
+      ],
+      [
+        "Bridgetown",
+        "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf"
+      ],
+      [
+        "CSIS",
+        "https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit"
+      ],
+      [
+        "IAPS · notification proposal",
+        "https://www.iaps.ai/research/operationalizing-us-china-ai-incident-notification/"
+      ]
+    ],
+    "37": [
+      [
+        "Financial Stability Board’s life insurance example, PDF pp. 58–59",
+        "https://www.fsb.org/uploads/P151026-1.pdf#page=58"
+      ],
+      [
+        "Bridgetown",
+        "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf"
+      ],
+      [
+        "FSB final report",
+        "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/"
+      ]
+    ],
+    "38": [
+      [
+        "FSB’s fraud example, PDF p. 14",
+        "https://www.fsb.org/uploads/P151026-1.pdf#page=14"
+      ],
+      [
+        "FSB final report",
+        "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/"
+      ]
+    ],
+    "39": [
+      [
+        "Paris Call",
+        "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security"
+      ],
+      [
+        "CeSIA, a signatory",
+        "https://cesia.org/en/publications/paris-call-ai-safety-cesia/"
+      ],
+      [
+        "Bridgetown",
+        "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf"
+      ],
+      [
+        "Seoul commitments",
+        "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024"
+      ]
+    ],
+    "40": [
+      [
+        "UN summit account",
+        "https://easterncaribbean.un.org/en/326590-bridgetown-special-summit-closes-call-action-ai-safety-humanity"
+      ],
+      [
+        "Bridgetown",
+        "https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf"
+      ],
+      [
+        "UN panel’s capacity brief",
+        "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building"
+      ]
+    ],
+    "41": [
+      [
+        "World Bank study",
+        "https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf"
+      ],
+      [
+        "Benin City trial",
+        "https://reproducibility.worldbank.org/index.php/catalog/419"
+      ]
+    ],
+    "42": [
+      [
+        "UN panel’s capacity brief",
+        "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building"
+      ],
+      [
+        "Otis and colleagues",
+        "https://doi.org/10.1287/mnsc.2024.06909"
+      ],
+      [
+        "research summary",
+        "https://haas.berkeley.edu/ibsi/research/the-uneven-impact-of-gen-ai/"
+      ]
+    ],
+    "01": [
+      [
+        "Tribunal commentary",
+        "https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot"
+      ],
+      [
+        "Guardian · fare advice",
+        "https://www.theguardian.com/world/2024/feb/16/air-canada-chatbot-lawsuit"
+      ]
+    ],
+    "02": [
+      [
+        "FTC · legal services claims",
+        "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+      ]
+    ],
+    "03": [
+      [
+        "FTC · facial recognition",
+        "https://www.ftc.gov/legal-library/browse/cases-proceedings/2023190-rite-aid-corporation-ftc-v"
+      ]
+    ],
+    "04": [
+      [
+        "Iowa Public Radio · reported advice",
+        "https://www.iowapublicradio.org/news-from-npr/2023-06-08/an-eating-disorders-chatbot-offered-dieting-advice-raising-fears-about-ai-in-health"
+      ]
+    ],
+    "05": [
+      [
+        "Los Angeles Times · supplier collapse",
+        "https://www.latimes.com/california/story/2024-07-03/lausds-highly-touted-ai-chatbot-to-help-students-fails-to-deliver"
+      ]
+    ],
+    "06": [
+      [
+        "The Register · reported database deletion",
+        "https://www.theregister.com/software/2025/07/21/vibe-coding-service-replit-deleted-production-database/719783"
+      ]
+    ],
+    "07": [
+      [
+        "The Markup · business guidance",
+        "https://themarkup.org/artificial-intelligence/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law"
+      ]
+    ],
+    "08": [
+      [
+        "FTC · detection claims",
+        "https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-approves-final-order-against-workado-llc-which-misrepresented-accuracy-its-artificial"
+      ]
+    ],
+    "09": [
+      [
+        "Sanctions opinion",
+        "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54/"
+      ]
+    ]
+  }
+}
