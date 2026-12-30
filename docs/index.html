@@ -1,122 +1,68 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alvorada — Research on AI and institutional power</title>
-<meta name="description" content="Alvorada examines how institutions delegate decisions to AI and whether people retain the power to challenge and correct them.">
-<meta property="og:title" content="Alvorada — Who holds power when AI decides?">
-<meta property="og:description" content="A research program on artificial intelligence, institutional power and the right to challenge a decision.">
-<meta property="og:image" content="https://cogno-us.github.io/alvorada-public/staircase.jpg">
-<meta property="og:type" content="website">
-<link rel="canonical" href="https://cogno-us.github.io/alvorada-public/">
-<link rel="icon" href="alvorada.svg">
-<link rel="stylesheet" href="landing.css">
-</head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header>
-  <div class="bound mast">
-    <a class="name" href="#top" aria-label="Alvorada home"><img src="alvorada.svg" width="55" height="48" alt="">Alvorada</a>
-    <nav aria-label="Main" id="nav">
-      <a href="#research">Research</a><a href="#evidence">Evidence</a><a href="#about">About</a>
-      <a class="archive" href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/README.md">Research archive <span aria-hidden="true">↗</span></a>
-    </nav>
-    <button id="menu" hidden aria-controls="nav" aria-expanded="false">Menu <i></i></button>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvorada — Who can still correct the systems that decide for us?</title>
+<link rel="stylesheet" href="homepage.css"></head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <a class="logo" href="./"><i aria-hidden="true"></i>Alvorada</a>
+    <div class="tag">A research program on AI and institutional power</div>
   </div>
+  <div class="line" aria-hidden="true"></div>
 </header>
-<main id="main">
-  <section class="hero" aria-labelledby="question">
-    <img class="scene" src="staircase.jpg" alt="A solitary figure ascending a broad staircase between monumental concrete columns" fetchpriority="high" width="1536" height="1024">
-    <div class="bound lead">
-      <p class="kicker">AI &amp; institutional governance</p>
-      <h1 id="question">Who holds power<br>when AI decides<span>?</span></h1>
-      <p class="deck">Alvorada studies how institutions delegate decisions to AI and whether people retain the power to challenge and correct them.</p>
-      <a class="jump" href="#research"><span aria-hidden="true">↓</span> Explore the research</a>
-    </div>
-  </section>
-  <section class="bound part" id="research">
-    <div class="side"><h2>Research</h2><span>01 / 03</span></div>
-    <div class="body">
-      <h3>Can the people responsible for an AI decision still change it?</h3>
-      <p class="intro">A public agency corrects a family’s income record. Its software imports the old figure overnight. The appeal is closed, but the family still hasn’t been paid.</p>
-      <p>In this hypothetical example, the official who can reverse the decision has no control over the record that keeps recreating it. Our research follows the decision across those boundaries.</p>
-      <div class="lines">
-        <details open>
-          <summary>Who controls the evidence?</summary>
-          <div><p>Start with the fact that decided the outcome. Who supplied it, who could dispute it, and whose version does the system use the next morning? The answers can reveal how a supplier exercises power even when a public official signs the decision.</p>
-          <a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/concepts/authority.md">Read the analysis of delegated authority ↗</a></div>
-        </details>
-        <details>
-          <summary>When does oversight make things worse?</summary>
-          <div><p>Requiring a second review of routine payments can leave fewer people available to investigate urgent withdrawals. A useful check can still cause harm elsewhere. To test that explanation, compare both queues and repeat with extra staff.</p>
-          <a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/propositions/oversight.md#t02">Examine the proposed comparison ↗</a></div>
-        </details>
-        <details>
-          <summary>What happens when the experts leave?</summary>
-          <div><p>Senior staff may recognize an unusual error because they once did the work themselves. If AI handles the routine work that taught them, how will a successor learn? Test new staff on unfamiliar exceptions after a delay, then see whether a replacement team can deliver a remedy.</p>
-          <a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/propositions/capacity.md#t09">Explore the study design ↗</a></div>
-        </details>
-      </div>
-    </div>
-  </section>
-  <section class="band" id="evidence">
-    <div class="bound part">
-      <div class="side"><h2>Evidence</h2><span>02 / 03</span></div>
-      <div class="body">
-        <p class="kicker">Monitoring AI agents &nbsp; / &nbsp; December 2026</p>
-        <h3>Which warnings reach a human reviewer?</h3>
-        <p class="intro">In a test of Anthropic’s monitoring systems, the research organization METR found that most of the activity flagged in the first stage disappeared from view before a person could examine it.</p>
-        <figure>
-          <figcaption>How test cases moved through the review process</figcaption>
-          <ol>
-            <li><b>1,065</b><div>Sampled for later monitoring<span style="--w:100%"></span></div></li>
-            <li><b>568</b><div>Flagged in the first stage<span style="--w:53.33%"></span></div></li>
-            <li><b>34</b><div>Shown to human reviewers<span style="--w:3.19%"></span></div></li>
-            <li><b>5</b><div>Flagged by reviewers for investigation<span style="--w:.47%"></span></div></li>
-          </ol>
-          <p>Source · <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-asynchronous-monitoring">METR, December 22, 2026 ↗</a>. The total combines 646 and 419 simulated cases sampled across two rounds. Each bar uses the same scale.</p>
-        </figure>
-        <p>All five cases that reviewers escalated had already been blocked by a separate control. The assessment used constructed activity histories. It cannot tell us how often real incidents occur.</p>
-        <p>That leaves a practical question for anyone designing oversight. If reviewers have the same amount of time, would they catch more unresolved problems if previously blocked events were handled separately?</p>
-        <a class="rulelink" href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/ALVORADA_AUTHORITY_CASES.md#c30">Read the case record and proposed test <span>↗</span></a>
-      </div>
-    </div>
-  </section>
-  <section class="bound part" id="about">
-    <div class="side"><h2>About</h2><span>03 / 03</span></div>
-    <div class="body">
-      <h3>Alvorada is a research program on AI and institutional power.</h3>
-      <p class="intro">We examine the decisions that shape people’s access to services, education and opportunities. Our central concern is what people can do when a consequential decision goes wrong.</p>
-      <p>The research draws on court records, regulatory proceedings, field studies and technical evaluations. Cases are selected to examine how a failure happens. They cannot establish how common it is. Our proposed tests describe what evidence would change our conclusions.</p>
-      <p>André de Lima leads Alvorada and founded Cognous, a company that develops AI governance technology. He has a commercial interest in this field. AI tools assist with research, writing and production, including the opening illustration.</p>
-      <div class="links">
-        <a class="rulelink" href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/ALVORADA_RESEARCH_SYNTHESIS.md">Research synthesis <span>↗</span></a>
-        <a class="rulelink" href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/ALVORADA_AUTHORITY_CASES.md">Case register <span>↗</span></a>
-        <a class="rulelink" href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/propositions/hypotheses.md">Hypotheses and study designs <span>↗</span></a>
-        <a class="rulelink" href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/bibliography/README.md">Annotated bibliography <span>↗</span></a>
-      </div>
-    </div>
-  </section>
-</main>
-<footer><div class="bound">
-  <a class="name" href="#top"><img src="alvorada.svg" width="55" height="48" alt="">Alvorada</a>
-  <a href="https://github.com/cogno-us/cognous-institutional-governance/issues">Suggest a correction ↗</a>
-  <a href="#top">Back to top ↑</a>
+<nav class="idx" aria-label="Sections">
+  <a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/ALVORADA_RESEARCH_SYNTHESIS.md">Essays</a><a href="#research">Research</a><a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/ALVORADA_AUTHORITY_CASES.md">Cases</a><a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/concepts/README.md">Frameworks</a><a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/ALVORADA_GOVERNABILITY_INDEX.md">Tools</a><a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/bibliography/README.md">Publications</a><a href="#about">About</a>
+</nav>
+<section class="principal">
+  <h1>Who can still correct the systems that increasingly decide for us?</h1>
+  <p>Consequential decisions are moving to AI faster than institutions build the capacity to challenge, reverse and learn from them. Alvorada examines where that capacity holds, where it erodes, and what evidence would show the difference.</p>
+  <div class="stats" aria-label="Research record">
+    <div><b>248</b><span>interlinked governance concepts</span></div>
+    <div><b>42</b><span>comparative case entries with source records</span></div>
+    <div><b>8</b><span>foundational propositions</span></div>
+    <div><b>12</b><span>independently testable hypotheses</span></div>
+  </div>
+</section>
+<section class="feature">
+  <div class="l">
+    <div class="kick">Investigation · Feature case</div>
+    <p class="feature-caption">Illustrative structure. Built from a constructed example; the full version would rest on documented records.</p>
+  </div>
+  <div class="r">
+    <h2>The reversal was signed. The record that produced the error was not reachable.</h2>
+    <p>A benefits decision is overturned on appeal. The software that holds the figure re-imports the old value overnight, and the next payment run repeats it. The official who signed the reversal cannot touch the source.</p>
+    <p>The investigation tracks the decision across those boundaries: who supplied the evidence, who could dispute it, and whose version the system used the next morning.</p>
+    <div class="note">Interpretation and constructed example. No claim about how often this occurs.</div>
+  </div>
+</section>
+<section class="themes" id="research">
+  <h2>Major research threads</h2>
+  <div class="trio">
+    <article><span class="k">Authority</span><h3>Who can challenge the facts behind a decision?</h3><p>Tracing the supplier of the evidence that decided the outcome.</p></article>
+    <article><span class="k">Oversight</span><h3>When does a safeguard displace a better one?</h3><p>Comparing review queues against the urgent work they crowd out.</p></article>
+    <article><span class="k">Competence</span><h3>What happens when the experts leave?</h3><p>Whether a successor can recognize an unfamiliar error once the routine work has been automated.</p></article>
+  </div>
+</section>
+</div>
+<footer id="about"><div class="wrap">
+  <p>Alvorada is a research program led by André de Lima, who also founded Cognous, a company that develops AI governance technology. AI tools assist with drafting and production; where they are used, it is stated.</p>
+  <div><a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/propositions/design.md">Methodology</a><br><a href="https://github.com/cogno-us/cognous-institutional-governance/blob/main/research/README.md">Research archive</a><br><a href="https://github.com/cogno-us/cognous-institutional-governance/issues">Corrections</a></div>
+  <div><a href="https://github.com/cogno-us/cognous-institutional-governance/issues/new">Contact</a><br><a href="https://github.com/cogno-us/cognous-institutional-governance/issues/new?title=Correction%20suggestion">Suggest a correction</a></div>
 </div></footer>
 <script>
-const menu=document.querySelector('#menu'),nav=document.querySelector('#nav');
-menu.hidden=false;
-function expand(on){
- menu.setAttribute('aria-expanded',String(on));
- nav.classList.toggle('open',on);
-}
-document.documentElement.classList.add('js');
-menu.addEventListener('click',()=>expand(!nav.classList.contains('open')));
-nav.addEventListener('click',()=>expand(false));
-document.addEventListener('keydown',e=>{
- if(e.key==='Escape' && nav.classList.contains('open')){expand(false);menu.focus()}
-});
+(function(){
+  var root=document.documentElement;
+  root.classList.add('js');
+  var line=document.querySelector('.line');
+  requestAnimationFrame(function(){ if(line) line.classList.add('drawn'); });
+  var targets=document.querySelectorAll('.feature, .themes h2, .trio article');
+  targets.forEach(function(el){ el.classList.add('reveal'); });
+  if(!('IntersectionObserver' in window)){ targets.forEach(function(el){el.classList.add('in');}); return; }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.15});
+  targets.forEach(function(el){ io.observe(el); });
+})();
 </script>
-</body>
-</html>
+</body></html>
