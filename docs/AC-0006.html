@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Three government research teams tested the same AI model on the same set of school mathematics problems. Singapore initially recorded an accuracy of 89.9%. The United States reported 96.4%. When the teams compared their software and the answers it had scored, they found that their evaluation systems handled the model’s responses differently. Singapore revised its result to 96.2%.">
+<title>Three institutes, one model and three scores — Alvorada</title>
+<link rel="stylesheet" href="homepage.css"><link rel="stylesheet" href="cases.css"></head>
+<body class="case-site">
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <a class="logo" href="./"><i aria-hidden="true"></i>Alvorada</a>
+    <div class="tag">A research program on AI and institutional power</div>
+  </div>
+  <div class="line" aria-hidden="true"></div>
+</header>
+<nav class="idx" aria-label="Sections">
+  <a href="essays.html">Essays</a>
+  <a href="research.html">Research</a>
+  <a href="cases.html" aria-current="page">Cases</a>
+  <a href="frameworks.html">Frameworks</a>
+  <a href="tools.html">Tools</a>
+  <a href="publications.html">Publications</a>
+  <a href="about.html">About</a>
+</nav>
+</div>
+<main class="wrap"><article class="report">
+    <div class="tools"><a href="cases.html" class="back">← All cases</a><button onclick="window.print()">Print / Save PDF</button></div>
+    <div class="eyebrow">AC-0006 &nbsp; · &nbsp; Governance initiative &nbsp; · &nbsp; Government</div>
+    <h1>Three institutes, one model and three scores</h1><p class="deck">The first joint testing exercise of the International Network of AI Safety Institutes</p>
+    <div class="meta">Evidence through 21 November 2024 &nbsp; · &nbsp; Revised 29 December 2026 &nbsp; · &nbsp; v0.1</div>
+    <div class="story"><h2 id="executive-summary">Executive summary</h2>
+<p>Three government research teams tested the same AI model on the same set of school mathematics problems. Singapore initially recorded an accuracy of 89.9%. The United States reported 96.4%. When the teams compared their software and the answers it had scored, they found that their evaluation systems handled the model’s responses differently. Singapore revised its result to 96.2%. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></p>
+<h2 id="background--an-international-exercise"><span>Background</span>An international exercise</h2>
+<p>In May 2024, governments meeting in Seoul announced plans to cooperate on the science of AI safety. The International Network of AI Safety Institutes subsequently identified joint testing as one of its priorities. Ahead of the network’s first meeting in San Francisco, the institutes in Singapore, the United Kingdom and the United States organized a pilot. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a>,<a href="#AC-0006-ref-2" aria-label="Reference 2">2</a></sup></p>
+<p>The three teams selected Meta’s Llama 3.1 405B. They used a set of mathematics word problems, a reading test that included questions the supplied passages could not answer, and a multilingual assessment covering 14 languages. They also used two testing platforms, Inspect and Moonshot. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></p>
+<h2 id="chronology--comparing-the-answers"><span>Chronology</span>Comparing the answers</h2>
+<p>In October and November 2024, specialists from the three institutes met weekly. For the mathematics test, each team supplied eight worked examples before asking the model to solve new problems. The US and Singapore teams used the same examples. Their first results were more than six percentage points apart. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></p>
+<p>The researchers exchanged code and output logs. They examined transcripts together and traced the discrepancy to two parts of the test. The software imposed different limits on how much text the model could produce. The teams also used different methods to extract the final answer from that text. They corrected the discrepancies and reported the revised results for the network’s 20–21 November meeting. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></p>
+<h2 id="evidence--the-published-comparison"><span>Evidence</span>The published comparison</h2>
+<h3 id="exhibit-1--correct-answers-on-the-gsm8k-mathematics-test">Exhibit 1 / Correct answers on the GSM8K mathematics test</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Institute</th>
+<th style="text-align: right;">Before review</th>
+<th style="text-align: right;">Reported after review</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Singapore</td>
+<td style="text-align: right;">89.9%</td>
+<td style="text-align: right;">96.2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">United Kingdom</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">94.8%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">96.4%</td>
+</tr>
+</tbody>
+</table>
+<p><em>The pilot report gives a before-and-after pair for Singapore only. It reports uncertainty of ±0.6 points for the UK and ±0.5 for the US. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></em></p>
+<p>The teams also varied the wording of their instructions on the reading test. The US team reported a score of 82.7 on a measure of agreement with reference answers, nearly ten points above the UK result. The report considered this variation separately from the mathematics scoring discrepancy. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></p>
+<p>The network described the exercise as a trial of joint evaluation methods. It did not issue a safety rating for the model. <sup><a href="#AC-0006-ref-1" aria-label="Reference 1">1</a></sup></p>
+</div><div class="notes"><h2 id="references">References</h2>
+<ol type="1">
+<li id="AC-0006-ref-1">International Network of AI Safety Institutes, November 2024. <a href="https://www.nist.gov/system/files/documents/2024/11/21/Improving%20International%20Testing%20of%20Foundation%20Models-%20%20%20A%20Pilot%20Testing%20Exercise%20from%20the%20International%20Network%20of%20AI%20Safety%20Institutes.pdf">Improving international testing of foundation models, figures A and B</a></li>
+<li id="AC-0006-ref-2">International Network of AI Safety Institutes, November 2024. <a href="https://www.nist.gov/system/files/documents/2024/11/20/Mission%20Statement%20-%20International%20Network%20of%20AISIs.pdf">Mission statement</a></li>
+</ol>
+<h2 id="revision-history">Revision history</h2>
+<p>29 December 2026</p>
+<ul>
+<li><strong>v0.1</strong> Initial account based on the sources listed above.</li>
+</ul>
+</div><aside class="info"><h2>Case information</h2><dl><dt>Case type</dt><dd><a href="cases.html?type=Governance+initiative">Governance initiative</a></dd><dt>Sector</dt><dd><a href="cases.html?sectors=Government">Government</a> · <a href="cases.html?sectors=Technology">Technology</a></dd><dt>Application</dt><dd><a href="cases.html?applications=AI+development+and+training">AI development and training</a> · <a href="cases.html?applications=Scientific+research">Scientific research</a></dd><dt>Governance topic</dt><dd><a href="cases.html?topics=Verification">Verification</a> · <a href="cases.html?topics=Transparency">Transparency</a> · <a href="cases.html?topics=Safety">Safety</a> · <a href="cases.html?topics=Institutional+competence">Institutional competence</a></dd><dt>Organization</dt><dd><a href="cases.html?organizations=US+AI+Safety+Institute">US AI Safety Institute</a> · <a href="cases.html?organizations=UK+AI+Safety+Institute">UK AI Safety Institute</a> · <a href="cases.html?organizations=Singapore+AI+Safety+Institute">Singapore AI Safety Institute</a></dd><dt>Technology</dt><dd><a href="cases.html?technologies=Llama+3.1+405B">Llama 3.1 405B</a> · <a href="cases.html?technologies=Inspect">Inspect</a> · <a href="cases.html?technologies=Moonshot">Moonshot</a></dd><dt>Geography</dt><dd><a href="cases.html?geography=International">International</a> · <a href="cases.html?geography=Singapore">Singapore</a> · <a href="cases.html?geography=United+Kingdom">United Kingdom</a> · <a href="cases.html?geography=United+States">United States</a></dd><dt>Evidence basis</dt><dd><a href="cases.html?evidence=Experimental+results">Experimental results</a> · <a href="cases.html?evidence=Official+institutional+disclosure">Official institutional disclosure</a></dd><dt>Case status</dt><dd><a href="cases.html?status=Concluded">Concluded</a></dd><dt>Event start</dt><dd>October 2024</dd><dt>Evidence through</dt><dd>21 November 2024</dd><dt>Last reviewed</dt><dd>29 December 2026</dd><dt>Last revised</dt><dd>29 December 2026</dd><dt>Comparable case</dt><dd><a href="AC-0003.html">AC-0003 · When developers estimated their own speed</a></dd></dl></aside>
+    <a class="read back" href="cases.html">← All cases</a></article><script src="registry.js" defer></script></main>
+<footer><div class="wrap"><span>© Alvorada</span><a href="./">Home</a></div></footer>
+</body></html>

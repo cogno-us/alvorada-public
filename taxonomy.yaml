@@ -1,0 +1,7 @@
+type: [Incident or failure, Deployment, Experiment or evaluation, Institutional decision, Regulatory or judicial action, Governance initiative]
+sectors: [Technology, Financial services, Healthcare, Government, Education, Legal services, Transportation, Manufacturing, Media and communications, Retail and consumer services, Defense and national security, Energy and infrastructure, Cross-sector]
+applications: [Generative AI, Autonomous agents, Decision support, Automated decision-making, Software engineering, Cybersecurity, Scientific research, Customer service, Surveillance and identification, Content moderation, Robotics, AI development and training]
+topics: [Authority, Accountability, Human oversight, Verification, Transparency, Correction and remedy, Delegation, Institutional competence, Operational capacity, Security and control, Safety, Incentives, Rights and fairness, Concentration and dependency, Systemic risk, Regulatory governance]
+evidence: [Official institutional disclosure, Independent investigation, Independent research, Regulatory record, Judicial record, Experimental results, Academic research, Journalism, Firsthand testimony]
+status: [Developing, Monitoring, Concluded, Historical]
+relationships: [Follow-up, Precedent, Comparable case, Same underlying event]
