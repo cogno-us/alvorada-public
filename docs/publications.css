@@ -1,5 +1,4 @@
 .line { transform: none }
-nav.idx a[aria-current] { color: var(--blue); box-shadow: inset 0 -3px var(--signal) }
 main { padding: 36px 0 60px }
 h1, h2 { font: 400 clamp(50px,6vw,86px)/1.06 var(--serif); letter-spacing: -.04em; margin: 0 0 32px }
 .books { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4vw; border-bottom: 1px solid var(--rule); padding-bottom: 40px }
@@ -13,7 +12,6 @@ article p { max-width: 59ch; margin: 0 0 24px; font-size: 17px }
 .download a { display: inline-flex; gap: 20px; align-items: center; padding: 10px 18px; background: var(--blue); color: white; text-decoration: none; font-weight: 600 }
 .download span { font: 22px/1 var(--sans) }
 .download a:hover { background: var(--ink) }
-.bibliography { display: inline-block; color: var(--blue); margin-top: 24px; text-underline-offset: 4px }
 @media(max-width: 800px) {
   .books { grid-template-columns: 1fr; gap: 48px }
   .subtitle { min-height: 0 }
