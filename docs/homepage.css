@@ -77,3 +77,18 @@ nav.idx a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
   .stats div{padding-inline:8px;overflow-wrap:anywhere}
   .feature h2{font-size:clamp(34px,9vw,46px)}
 }
+
+/* About Alvorada */
+.about { border-top: 1px solid var(--ink); padding: 32px 0 clamp(52px,7vw,96px); scroll-margin-top: 16px }
+.about h2 { margin: 0 0 36px; font: 400 34px/1.2 var(--sans); letter-spacing: -.02em }
+.about-columns { display: grid; grid-template-columns: 5fr 6fr; gap: 8% }
+.about .kick { margin: 0 0 16px; color: var(--mute); line-height: 1.5 }
+.about p { margin: 0 0 1em; font-size: 17px; max-width: 65ch }
+.about p:last-child { margin-bottom: 0 }
+.about p + .kick { margin-top: 32px }
+.about .mission { font: 400 clamp(30px,3vw,44px)/1.16 var(--serif); letter-spacing: -.02em; color: var(--blue); max-width: 25ch }
+.about a { color: var(--blue); text-underline-offset: 4px }
+.about a:hover { color: var(--ink) }
+@media (max-width: 850px) {
+  .about-columns { grid-template-columns: 1fr; gap: 40px }
+}
