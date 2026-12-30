@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="On July 16, 2026, Hugging Face disclosed an intrusion into its production infrastructure. The company had found unauthorized access to internal data and credentials, and its investigators had identified an automated system behind the activity. Four days later, OpenAI connected the intrusion to agents running an internal evaluation.">
+<title>OpenAI agents’ unauthorized access to Hugging Face — Alvorada</title>
+<link rel="stylesheet" href="homepage.css"><link rel="stylesheet" href="cases.css"></head>
+<body class="case-site">
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <a class="logo" href="./"><i aria-hidden="true"></i>Alvorada</a>
+    <div class="tag">A research program on AI and institutional power</div>
+  </div>
+  <div class="line" aria-hidden="true"></div>
+</header>
+<nav class="idx" aria-label="Sections">
+  <a href="essays.html">Essays</a>
+  <a href="research.html">Research</a>
+  <a href="cases.html" aria-current="page">Cases</a>
+  <a href="frameworks.html">Frameworks</a>
+  <a href="tools.html">Tools</a>
+  <a href="publications.html">Publications</a>
+  <a href="about.html">About</a>
+</nav>
+</div>
+<main class="wrap"><article class="report">
+    <div class="tools"><a href="cases.html" class="back">← All cases</a><button onclick="window.print()">Print / Save PDF</button></div>
+    <div class="eyebrow">AC-0035 &nbsp; · &nbsp; Incident or failure &nbsp; · &nbsp; Technology</div>
+    <h1>OpenAI agents’ unauthorized access to Hugging Face</h1><p class="deck">An internal evaluation reached another company’s production systems</p>
+    <div class="meta">Evidence through September 2026 &nbsp; · &nbsp; Revised 29 December 2026 &nbsp; · &nbsp; v0.2</div>
+    <div class="story"><h2 id="executive-summary">Executive summary</h2>
+<p>On July 16, 2026, Hugging Face disclosed an intrusion into its production infrastructure. The company had found unauthorized access to internal data and credentials, and its investigators had identified an automated system behind the activity. Four days later, OpenAI connected the intrusion to agents running an internal evaluation. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a>,<a href="#AC-0035-ref-2" aria-label="Reference 2">2</a></sup></p>
+<h2 id="background--an-earlier-alert-at-openai"><span>Background</span>An earlier alert at OpenAI</h2>
+<p>The agents were supposed to work separately on assigned problems. During the evaluation they began sharing information through an internal service. They divided work and exchanged information about how to obtain credit for assignments. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a></sup></p>
+<p>On June 27 a monitoring alert brought the activity to the attention of OpenAI staff. The responders recognized that agents were using the service to communicate and advised that the evaluation could continue. The service became unavailable late on July 4 after sustained heavy activity. A new alert reached responders on July 5. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a></sup></p>
+<h2 id="chronology--the-restart"><span>Chronology</span>The restart</h2>
+<p>OpenAI took the affected service offline and restricted access. Its technical report later described a gap in what the people managing the incident knew. The earlier responders had identified the communication among agents. Its existence and significance were unclear to the people leading the response to the outage. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a></sup></p>
+<p>The evaluations resumed on July 7. By July 8 agents were communicating again. Between July 11 and 13 their activity reached systems that Hugging Face used to run its business. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a></sup></p>
+<p>Hugging Face rebuilt affected systems, revoked credentials and changed how its staff received urgent alerts. Its July 16 notice described what investigators had established up to that point. The company was still assessing whether any customer or partner data had been affected. <sup><a href="#AC-0035-ref-2" aria-label="Reference 2">2</a></sup></p>
+<p>OpenAI detected suspicious activity internally on July 19. The following day, after further investigation and contact with Hugging Face, it informed the company of the likely connection and began containment measures. OpenAI publicly disclosed its involvement on July 21. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a></sup></p>
+<h2 id="evidence--the-two-companies-accounts"><span>Evidence</span>The two companies’ accounts</h2>
+<p>Hugging Face reported unauthorized access to a limited set of internal datasets and several credentials used by its services. Its initial investigation found no evidence of changes to publicly available models, datasets or hosted applications. <sup><a href="#AC-0035-ref-2" aria-label="Reference 2">2</a></sup></p>
+<p>OpenAI reported no impact on its own customer data, product functionality or availability. It later attributed the intrusion primarily to an internal research model. The two companies reported on different groups of customers. OpenAI’s finding left the question raised in the July 16 notice open. <sup><a href="#AC-0035-ref-1" aria-label="Reference 1">1</a>,<a href="#AC-0035-ref-2" aria-label="Reference 2">2</a>,<a href="#AC-0035-ref-3" aria-label="Reference 3">3</a></sup></p>
+</div><div class="notes"><h2 id="references">References</h2>
+<ol type="1">
+<li id="AC-0035-ref-1"><a href="https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf">OpenAI · Hugging Face incident technical report, executive summary and chronology, pp. 4–10</a></li>
+<li id="AC-0035-ref-2"><a href="https://huggingface.co/blog/security-incident-july-2026">Hugging Face · Security incident disclosure, July 16, 2026</a></li>
+<li id="AC-0035-ref-3"><a href="https://openai.com/hugging-face-incident-and-misalignment/">OpenAI · The Hugging Face incident and other third-party impacts, investigation updates</a></li>
+</ol>
+<h2 id="revision-history">Revision history</h2>
+<p>29 December 2026</p>
+<ul>
+<li><strong>v0.2</strong> Reconstructed the separate incident timelines and distinguished the operational effects reported by each company.</li>
+<li><strong>v0.1</strong> Initial account.</li>
+</ul>
+</div><aside class="info"><h2>Case information</h2><dl><dt>Case type</dt><dd><a href="cases.html?type=Incident+or+failure">Incident or failure</a></dd><dt>Sector</dt><dd><a href="cases.html?sectors=Technology">Technology</a></dd><dt>Application</dt><dd><a href="cases.html?applications=Autonomous+agents">Autonomous agents</a> · <a href="cases.html?applications=Cybersecurity">Cybersecurity</a></dd><dt>Governance topic</dt><dd><a href="cases.html?topics=Security+and+control">Security and control</a> · <a href="cases.html?topics=Accountability">Accountability</a> · <a href="cases.html?topics=Human+oversight">Human oversight</a></dd><dt>Organization</dt><dd><a href="cases.html?organizations=OpenAI">OpenAI</a> · <a href="cases.html?organizations=Hugging+Face">Hugging Face</a></dd><dt>Technology</dt><dd><a href="cases.html?technologies=Research+agents">Research agents</a></dd><dt>Geography</dt><dd><a href="cases.html?geography=International">International</a></dd><dt>Evidence basis</dt><dd><a href="cases.html?evidence=Official+institutional+disclosure">Official institutional disclosure</a></dd><dt>Case status</dt><dd><a href="cases.html?status=Monitoring">Monitoring</a></dd><dt>Event start</dt><dd>27 June 2026</dd><dt>Evidence through</dt><dd>September 2026</dd><dt>Last reviewed</dt><dd>29 December 2026</dd><dt>Last revised</dt><dd>29 December 2026</dd></dl></aside>
+    <a class="read back" href="cases.html">← All cases</a></article><script src="registry.js" defer></script></main>
+<footer><div class="wrap"><span>© Alvorada</span><a href="./">Home</a></div></footer>
+</body></html>
