@@ -21,10 +21,10 @@ th,td{padding:16px 12px;border-bottom:1px solid var(--rule)}
 thead th{font:700 12px/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase;border-color:var(--ink)}
 tbody th{width:41%;font:600 17px/1.4 var(--sans)}
 tbody td{font:20px/1.35 var(--serif)}
-tbody a{display:flex;gap:14px;align-items:baseline}
+.directory tbody a{display:flex;gap:14px;align-items:baseline}
 tbody tr{position:relative}
-tbody a:after{content:"";position:absolute;inset:0}
-tbody tr:hover,tbody tr:focus-within{background:#e8e6df}
+.directory tbody a:after{content:"";position:absolute;inset:0}
+.directory tbody tr:hover,.directory tbody tr:focus-within{background:#e8e6df}
 .close{font:400 clamp(25px,2.5vw,34px)/1.32 var(--serif);color:var(--blue);border-top:2px solid var(--signal);padding-top:24px;max-width:29em}
 .jump,.pager{font:600 15px/1.45 var(--sans)}
 .jump{display:inline-block;margin:0 0 36px}
@@ -40,10 +40,22 @@ article{scroll-margin-top:30px}
 @media(max-width:720px){
 .wrap{padding-inline:20px}.mast{padding-top:18px}.mast .top{gap:10px}.tag{font-size:10px;max-width:16em;text-align:right}
 .line{margin-top:18px}nav.idx a{font-size:14px;margin-right:9px;padding:12px 9px 12px 0}
-thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-table,tbody,tbody tr,tbody th,tbody td{display:block;width:100%}
-tbody th{padding:15px 0 5px;border:0}tbody td{padding:0 0 16px 34px;font-size:19px}
+.directory thead,.terms thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:is(.directory,.terms) :is(tbody,tr,th,td),.directory,.terms{display:block;width:100%}
+.directory tbody th,.terms tbody th{padding:15px 0 5px;border:0}.directory tbody td{padding:0 0 16px 34px;font-size:19px}
 tbody .number{min-width:20px}.pager{flex-direction:column}
 }
 @media(max-width:420px){.tag{max-width:none;text-align:left;font-size:10px}.mast .top{display:block}.logo{margin-bottom:12px}}
 @media print{.mast,nav,footer,.jump,.skip{display:none}main{padding:0}body{background:white}li,tr,.close{break-inside:avoid}h2{break-after:avoid}}
+
+.overview .label{text-transform:none}
+.comparison{table-layout:fixed}
+.comparison td,.comparison th{vertical-align:top}
+.comparison th{width:auto}
+.comparison:has(th:nth-child(3)) th:first-child{width:40%}
+.prose p.close{margin-top:40px}
+@media(max-width:720px){
+.terms tbody td{padding:0 0 16px}
+.comparison td,.comparison th{padding:12px 5px;font-size:16px}
+.comparison thead th{font-size:13px;letter-spacing:0;text-transform:none}
+}
