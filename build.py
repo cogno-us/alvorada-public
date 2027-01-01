@@ -90,7 +90,16 @@ def profile(m):
         pairs.append((rel,f'<a href="{target}.html">{target} · {by_id[target]["title"]}</a>'))
     if m.get('book_references'):
         pairs.append(('Book', ' · '.join(map(esc,m['book_references']))))
-    return '<aside class="info"><h2>Case information</h2><dl>'+''.join(f'<dt>{l}</dt><dd>{v}</dd>' for l,v in pairs)+'</dl></aside>'
+    return '<aside class="info"><h2 id="case-information">Case information</h2><dl>'+''.join(f'<dt>{l}</dt><dd>{v}</dd>' for l,v in pairs)+'</dl></aside>'
+
+def contents(m):
+    links=[]
+    for anchor,heading in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>',m['body']):
+        if anchor=='executive-summary':continue  # It follows the list directly.
+        label=re.match(r'<span>(.*?)</span>',heading)
+        links.append((anchor,label[1] if label else heading))
+    links.append(('case-information','Case information'))
+    return '<nav class="contents" aria-labelledby="contents-title"><h2 id="contents-title">On this page</h2><ul>'+''.join(f'<li><a href="#{a}">{l}</a></li>' for a,l in links)+'</ul></nav>'
 
 # If any event is known only to a month, use IDs to break ties within that month.
 partial={m['event_start'] for m in records if len(m['event_start'])==7}
@@ -119,6 +128,7 @@ for m in records:
     <div class="eyebrow">{key} &nbsp; · &nbsp; {kind} &nbsp; · &nbsp; {esc(m['sectors'][0])}</div>
     <h1>{m['title']}</h1><p class="deck">{m['subtitle']}</p>
     <div class="meta">Evidence through {day} &nbsp; · &nbsp; Revised {when(m['last_revised'])} &nbsp; · &nbsp; v{m['version']}</div>
+    {contents(m)}
     <div class="story">{m['body']}</div>{profile(m)}
     <a class="read back" href="cases.html">← All cases</a></article>"""
     pages[filename]=(m['title'],excerpt,content)
@@ -127,14 +137,15 @@ def select(k):
     values=sorted({v for m in records for v in m[k]},reverse=k=='year')
     options=''.join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in values)
     return f'<label>{facets[k]}<select data-key="{k}"><option value="">All</option>{options}</select></label>'
-fields=[select(k) for k in facets]
+main=['topics','type','sectors']
+fields=[select(k) for k in main+[k for k in facets if k not in main]]
 intro="Documented accounts of AI in use, with timelines, evidence and original sources."
 registry=f"""<div class="directory"><h1>Case registry</h1><p class="deck">{intro}</p>
 <div class="controls">
 <div class="find"><input type="search" aria-label="Search cases" placeholder="Search cases, organizations or keywords">
 <label>Sort by <select id="sort"><option value="id">Case ID</option><option value="updated">Recently revised</option><option value="start">Newest event</option><option value="oldest">Oldest event</option></select></label></div>
-<div class="facets">{''.join(fields[:4])}</div>
-<details><summary>More filters</summary><div class="facets extra">{''.join(fields[4:])}</div></details>
+<div class="facets">{''.join(fields[:3])}</div>
+<details><summary>More filters</summary><div class="facets extra">{''.join(fields[3:])}</div></details>
 <div class="results"><output aria-live="polite">{len(rows)} cases</output><button id="clear" type="button">Clear all</button></div>
 <div class="chosen"></div></div>
 <div id="entries">{''.join(rows)}</div>
@@ -161,7 +172,8 @@ if '--preview' in sys.argv:
     for css in ['homepage','cases','nav']:
         html=html.replace(f'<link rel="stylesheet" href="{css}.css">','<style>'+(docs/(css+'.css')).read_text()+'</style>')
     html=html.replace('<script src="nav.js"></script>','<script>'+(docs/'nav.js').read_text()+'</script>')
-    # Hash links switch views in this file, so the skip link is left out.
+    # Hash links switch views in this file, so the skip link and section lists are left out.
+    html=re.sub(r'<nav class="contents".*?</nav>','',html)
     html=html.replace('<a class="skip" href="#main">Skip to content</a>\n','')
     html=re.sub(r'href="(cases|AC-\d+)\.html',r'href="#\1.html',html)
     html=re.sub(r'href="(\./|[a-z]+\.html)"',r'href="https://alvorada-ai.org/\1"',html)
