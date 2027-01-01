@@ -92,3 +92,27 @@ tbody .number{min-width:20px}.pager{flex-direction:column}
 .index-entry li{padding:0;margin:0;font:16px/1.55 var(--sans)}
 @media(max-width:540px){.index-entry ul{flex-direction:column}.framework-nav{gap:4px 16px}.evidence,.explore{margin-top:34px}}
 @media print{.evidence details::details-content{display:block;content-visibility:visible}.evidence li,.case-ref{break-inside:avoid}}
+
+/* Four layers and constitutional comparisons */
+.questions{margin:36px 0;max-width:900px;border-block:1.5px solid var(--ink)}
+.questions section{display:grid;grid-template-columns:185px minmax(0,1fr);gap:22px;padding:28px 0;scroll-margin-top:16px}
+.questions section+section{border-top:1px solid var(--rule)}
+.questions .number{padding-top:8px}
+.questions section:target{box-shadow:inset 4px 0 var(--signal);padding-left:16px}
+.questions h2{margin:0 0 10px;font-size:clamp(27px,2.6vw,35px)}
+.questions p,.catalogue p{margin:0;line-height:1.5;font-family:var(--serif);font-size:clamp(19px,1.6vw,21px)}
+.source-link,.topic a,.browse a,#search,.label a{font:600 15px/1.5 var(--sans)}
+.source-link,.topic a{display:inline-block;margin-top:12px}
+.choices{padding-left:1.25em}.choices li{margin-bottom:1em}
+#browse{max-width:730px;margin-top:28px;scroll-margin-top:20px}
+#find{display:block;width:100%;padding:12px;border:1px solid var(--blue);background:white;font:400 18px var(--sans);margin:7px 0}
+#find:focus,summary:focus-visible{outline:3px solid #805614;outline-offset:3px}
+.browse{display:flex;gap:8px 20px;flex-wrap:wrap;margin:15px 0}
+.catalogue{scroll-margin-top:20px}
+.catalogue>p{margin-bottom:16px;font-style:italic}
+.topic{border-top:1px solid var(--rule)}
+.topic summary{cursor:pointer;font:600 18px/1.45 var(--sans);padding:15px 0;color:var(--blue)}
+.topic summary::marker{color:#785214}
+.topic[open]{padding-bottom:20px}
+.topic p+p{margin-top:10px}
+@media(max-width:720px){.questions section{display:block;padding:20px 0}.questions h2{margin-top:6px}.framework-nav a{padding-block:6px}}
