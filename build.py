@@ -12,6 +12,7 @@ from datetime import date
 from urllib.parse import urlencode
 import json
 vocab=yaml.safe_load((root/'taxonomy.yaml').read_text())
+# Case information links filter the list by these.
 facets=dict(type="Case type",sectors="Sector",applications="Application",topics="Governance topic",organizations="Organization",technologies="Technology",geography="Geography",evidence="Evidence basis",year="Event year",status="Case status")
 
 def when(iso):
@@ -57,7 +58,7 @@ def read_case(path):
         ids=match[1].split(', ')
         if any(not 1<=int(i)<=n for i in ids):raise ValueError(f"Check citation in {path}")
         return '<sup>'+','.join(f'<a href="#ref-{i}" aria-label="Reference {i}">{i}</a>' for i in ids)+'</sup>'
-    html=subprocess.run(['pandoc','-f','gfm-raw_html','-t','html5','--wrap=none'],input=body,text=True,capture_output=True,check=True).stdout
+    html=subprocess.run(['pandoc','-f','gfm-raw_html-tex_math_dollars','-t','html5','--wrap=none'],input=body,text=True,capture_output=True,check=True).stdout
     html=re.sub(r'\[(\d+(?:, \d+)*)\]',citation,html)
     html=re.sub(r'<h2([^>]*)>([^<]+?) / ',r'<h2\1><span>\2</span>',html)
     tmp,links=html.split('id="references">',1)
@@ -90,16 +91,7 @@ def profile(m):
         pairs.append((rel,f'<a href="{target}.html">{target} · {by_id[target]["title"]}</a>'))
     if m.get('book_references'):
         pairs.append(('Book', ' · '.join(map(esc,m['book_references']))))
-    return '<aside class="info"><h2 id="case-information">Case information</h2><dl>'+''.join(f'<dt>{l}</dt><dd>{v}</dd>' for l,v in pairs)+'</dl></aside>'
-
-def contents(m):
-    links=[]
-    for anchor,heading in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>',m['body']):
-        if anchor=='executive-summary':continue  # It follows the list directly.
-        label=re.match(r'<span>(.*?)</span>',heading)
-        links.append((anchor,label[1] if label else heading))
-    links.append(('case-information','Case information'))
-    return '<nav class="contents" aria-labelledby="contents-title"><h2 id="contents-title">On this page</h2><ul>'+''.join(f'<li><a href="#{a}">{l}</a></li>' for a,l in links)+'</ul></nav>'
+    return '<section class="info"><h2 id="case-information">Case information</h2><dl>'+''.join(f'<dt>{l}</dt><dd>{v}</dd>' for l,v in pairs)+'</dl></section>'
 
 # If any event is known only to a month, use IDs to break ties within that month.
 partial={m['event_start'] for m in records if len(m['event_start'])==7}
@@ -110,48 +102,32 @@ for m in records:
     filename=key+'.html'
     kind=esc(m['type'][0])
     day=when(m['evidence_through'])
-    org=esc(m['organizations'][0])
-    if len(m['organizations'])>1:org+=f" +{len(m['organizations'])-1}"
     excerpt=re.sub(r'\[\d+(?:, \d+)*\]','',m['summary']).strip()
     data={k:m[k] for k in facets}
     event=m['event_start']
     data.update(id=key,start=event[:7] if event[:7] in partial else event,updated=m['last_revised'],text=m['title']+' '+m['search']+' '+m['subtitle'])
-    rows.append(f"""<article class="entry" data-record="{esc(json.dumps(data,ensure_ascii=False))}">
-    <div class="number">{key}<small>{kind}</small><small>{when(m['event_start'])}</small></div>
-    <div><h2><a href="{filename}">{m['title']}</a></h2><p>{excerpt}</p>
-    <div class="subjects">{facet_links(m,'topics')}</div>
-    <a class="read" href="{filename}">Read case <span aria-hidden="true">→</span></a></div>
-    <div class="dates">{org}<small>Evidence through {day}</small><small>{esc(m['status'][0])}</small></div></article>""")
+    rows.append((data['start'],f"""<article class="entry" data-record="{esc(json.dumps(data,ensure_ascii=False))}">
+    <div><h2><a href="{filename}">{m['title']}</a></h2><p class="note">{when(m['event_start'][:7])}<br>{kind}<br>{esc(m['sectors'][0])}</p></div>
+    <div><p>{excerpt}</p><p class="note">{', '.join(map(esc,m['topics']))}</p></div></article>"""))
     content=f"""<article class="report">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a class="case-path" href="cases.html">Cases</a></li><li><span aria-current="page">{key}</span></li></ol></nav>
-    <div class="tools"><button onclick="window.print()">Print / Save PDF</button></div>
-    <div class="eyebrow">{key} &nbsp; · &nbsp; {kind} &nbsp; · &nbsp; {esc(m['sectors'][0])}</div>
     <h1>{m['title']}</h1><p class="deck">{m['subtitle']}</p>
-    <div class="meta">Evidence through {day} &nbsp; · &nbsp; Revised {when(m['last_revised'])} &nbsp; · &nbsp; v{m['version']}</div>
-    {contents(m)}
-    <div class="story">{m['body']}</div>{profile(m)}
-    <a class="read back" href="cases.html">← All cases</a></article>"""
+    <p class="meta">Evidence through {day}. Revised {when(m['last_revised'])}, v{m['version']}.</p>
+    <div class="columns"><div class="column"><div class="story">{m['body']}</div>
+    <a class="back" href="cases.html">← All cases</a></div>
+    <aside class="side" aria-label="About this case">{profile(m)}<button type="button" onclick="window.print()">Print or save as PDF</button></aside></div></article>"""
     pages[filename]=(m['title'],excerpt,content)
 
-def select(k):
-    values=sorted({v for m in records for v in m[k]},reverse=k=='year')
-    options=''.join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in values)
-    return f'<label>{facets[k]}<select data-key="{k}"><option value="">All</option>{options}</select></label>'
-main=['topics','type','sectors']
-fields=[select(k) for k in main+[k for k in facets if k not in main]]
+# Newest event first. Equal dates keep the order of their IDs.
+rows=[row for _,row in sorted(rows,key=lambda r:r[0],reverse=True)]
 intro="Documented accounts of AI in use, with timelines, evidence and original sources."
-registry=f"""<div class="directory"><h1>Case registry</h1><p class="deck">{intro}</p>
-<div class="controls">
-<div class="find"><input type="search" aria-label="Search cases" placeholder="Search cases, organizations or keywords">
-<label>Sort by <select id="sort"><option value="id">Case ID</option><option value="updated">Recently revised</option><option value="start">Newest event</option><option value="oldest">Oldest event</option></select></label></div>
-<div class="facets">{''.join(fields[:3])}</div>
-<details><summary>More filters</summary><div class="facets extra">{''.join(fields[3:])}</div></details>
-<div class="results"><output aria-live="polite">{len(rows)} cases</output><button id="clear" type="button">Clear all</button></div>
-<div class="chosen"></div></div>
+registry=f"""<div class="directory"><div class="finder"><div><h1>Cases</h1><p class="deck">{intro}</p></div>
+<div class="find"><label for="find">Search all {len(rows)} cases</label><input type="search" id="find" placeholder="Try verification, legal or Anthropic">
+<output for="find" aria-live="polite">{len(rows)} cases, newest event first</output><div class="chosen"></div></div></div>
 <div id="entries">{''.join(rows)}</div>
-<p id="empty" hidden>No cases match this combination. <button type="button">Clear filters</button></p></div>"""
+<p id="empty" hidden>No cases match. Try fewer or different words.</p></div>"""
 js=(docs/'registry.js').read_text()
-pages['cases.html']=('Case registry',intro,registry+'<script src="registry.js" defer></script>')
+pages['cases.html']=('Cases',intro,registry+'<script src="registry.js" defer></script>')
 for name,(title,description,content) in pages.items():
     if name!='cases.html':
         content+='<script src="registry.js" defer></script>'
@@ -168,12 +144,10 @@ if '--preview' in sys.argv:
         if name=='cases.html':continue
         content=re.sub(r'<(h[23]) id="([^"]+)">', r'<\1 class="\2">',content)
         sections+=f'<section id="{name}">{content}</section>'
-    html=layout.substitute(title='Case registry',description=intro,current='page',content='<section id="cases.html">'+registry+'</section>'+sections)
-    for css in ['homepage','cases','nav']:
+    html=layout.substitute(title='Cases',description=intro,current='page',content='<section id="cases.html">'+registry+'</section>'+sections)
+    for css in ['site']:
         html=html.replace(f'<link rel="stylesheet" href="{css}.css">','<style>'+(docs/(css+'.css')).read_text()+'</style>')
-    html=html.replace('<script src="nav.js"></script>','<script>'+(docs/'nav.js').read_text()+'</script>')
-    # Hash links switch views in this file, so the skip link and section lists are left out.
-    html=re.sub(r'<nav class="contents".*?</nav>','',html)
+    # Hash links switch views in this file, so the skip link is left out.
     html=html.replace('<a class="skip" href="#main">Skip to content</a>\n','')
     html=re.sub(r'href="(cases|AC-\d+)\.html',r'href="#\1.html',html)
     html=re.sub(r'href="(\./|[a-z]+\.html)"',r'href="https://alvorada-ai.org/\1"',html)
