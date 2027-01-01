@@ -1,0 +1,38 @@
+.research{max-width:880px;margin:auto;overflow-wrap:anywhere}
+.research :is(h2,details){scroll-margin-top:24px}
+.research h2{margin-top:1.6em;text-wrap:balance}
+.research h3,.research summary{font:600 clamp(18px,1.6vw,21px)/1.4 var(--sans)}
+.research h3{margin:1.5em 0 .5em}
+.shortcuts,.note,.key,.sources,.priorities div{font:16px/1.55 var(--sans)}
+.shortcuts{display:flex;flex-wrap:wrap;gap:8px 25px;font-weight:600}
+.overview{margin:16px 0 30px}
+.overview th,.overview td{width:auto;padding:10px 8px}
+.overview a{display:flex;gap:16px;align-items:baseline}
+.overview td,.key dt,summary small{font:600 15px/1.45 var(--sans);color:#745011}
+.overview tr:hover,.assessment summary:hover{background:#e8e6df}
+.key{display:grid;grid-template-columns:auto 1fr;gap:10px 22px}
+.key dd{margin:0}
+.assessment{border-top:1px solid var(--rule)}
+.assessment:last-of-type{border-bottom:1px solid var(--rule)}
+.assessment summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:18px;padding:20px 6px;color:var(--blue)}
+.assessment summary::-webkit-details-marker{display:none}
+.assessment summary:focus-visible{outline:3px solid #805614}
+.assessment summary:after{content:"+";font:400 26px/1 var(--sans)}
+.assessment[open] summary:after{content:"−"}
+.assessment small{display:block;margin-top:5px}
+.assessment .prose,.sources{margin-inline:42px}
+.sources{padding:0 0 25px}
+.sources h3{font-size:16px}
+.sources ol{padding-left:20px}
+.priorities{padding-left:1.4em;font:22px/1.4 var(--serif)}
+.priorities li{padding-block:12px;border-top:1px solid var(--rule)}
+.priorities div{margin-top:8px}
+.priorities a{padding:6px}
+@media(max-width:600px){
+.overview th,.overview td{font-size:14px;padding:11px 3px}
+.overview thead th{font-size:11px;letter-spacing:.05em}
+.overview a,.assessment summary{gap:8px}
+.assessment .prose,.sources{margin:0}
+.key{display:block}.key dd{margin-bottom:12px}
+}
+@media print{.assessment::details-content{display:block;content-visibility:visible}.assessment summary:after,.shortcuts{display:none}.assessment summary,h2,h3{break-after:avoid}}
