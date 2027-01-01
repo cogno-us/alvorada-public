@@ -12,7 +12,7 @@ function matches(d,params){
 function init(){
   const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
   function trail(path,filtered){
-    for(const a of all('.back')){a.href=path;a.textContent=filtered?'← Back to results':'← All cases'}
+    for(const a of all('.back')){a.href=path;a.textContent=filtered?'Back to results':'All cases'}
     for(const a of all('.case-path')){a.href=path;a.textContent=filtered?'Cases (your results)':'Cases'}
   }
   if(!$('.directory')){

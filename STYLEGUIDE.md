@@ -85,8 +85,12 @@ A chip names a category. It is never a button for doing something, and never a d
 
 ## Links and controls
 
+![Forward, back and up carets](styleguide/carets.png)
+
 - **Links** are black and underlined. The line thickens under the pointer. If something is not underlined, it is not a link; the menu, the logo and chips are the exceptions.
 - **A concept name is underlined only when it has a full discussion.**
+- **Carets** show direction, never decoration. A forward caret follows the words, a back caret comes before them, and an up caret returns to a list on the same page. They are drawn by the classes `next`, `prev` and `up`, 7 × 11 px with a 2 px line, and the underline stops at the words. Don't type arrows.
+- **Links to other sites** have no mark. Name the source in the link.
 - **The current menu item** has a thicker underline.
 - **Buttons** that act on the page, such as "Open all four", look like links.
 - **Search boxes** are white with a thin black border, 44 px tall, with a label above.
