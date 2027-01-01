@@ -21,8 +21,9 @@ small{display:block}
 sup{line-height:0}
 
 /* 2. Chips name a category. Layers have a color, ratings a tone, case facts an outline. */
-.chip{display:inline-block;width:100px;text-align:center;padding:2px 8px;border:1px solid var(--ink);font-size:13px;line-height:18px;font-weight:500;letter-spacing:0;color:var(--ink);text-decoration:none;max-width:100%}
+.chip{display:inline-block;width:100px;padding:2px 8px;border:1px solid var(--ink);font-size:13px;line-height:18px;font-weight:500;letter-spacing:0;color:var(--ink);text-decoration:none;max-width:100%}
 a.chip:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip:is(.descriptive,.explanatory,.normative,.prescriptive){text-align:center}
 .chip.descriptive{background:var(--descriptive);border-color:var(--descriptive);color:#fff}
 .chip.explanatory{background:var(--explanatory);border-color:var(--explanatory);color:var(--ink)}
 .chip.normative{background:var(--normative);border-color:var(--normative);color:#fff}
@@ -32,7 +33,7 @@ a.chip:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .chip.open{border-style:dashed}
 .chip.principle{background:#dedad0;border-color:#dedad0}
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(184px,100%),1fr));gap:6px}
-.chips .chip{display:flex;justify-content:center;align-items:center;gap:6px;width:auto}
+.chips .chip{display:flex;justify-content:space-between;gap:8px;width:auto;text-align:left}
 .chips :is(a,button).chip{min-height:28px;padding-block:4px;text-decoration:none}
 .chosen:empty{display:none}
 
