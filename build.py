@@ -10,7 +10,7 @@ docs = root / "docs"
 layout = Template((root/"templates/case.html").read_text())
 from datetime import date
 from urllib.parse import urlencode
-import json
+import json, hashlib
 from collections import Counter
 vocab=yaml.safe_load((root/'taxonomy.yaml').read_text())
 # Case information links filter the list by these.
@@ -139,6 +139,16 @@ sitemap=docs/'sitemap.xml'
 xml=re.sub(r'<url><loc>https://alvorada-ai\.org/(?:cases|AC-\d+)\.html</loc></url>','',sitemap.read_text())
 urls=''.join(f'<url><loc>https://alvorada-ai.org/{name}</loc></url>' for name in pages)
 sitemap.write_text(xml.replace('</urlset>',urls+'</urlset>'))
+
+# Put a fingerprint of each shared file in its links, so a browser never pairs a new page with an old stylesheet.
+def stamp(html):
+    for name in ('site.css','registry.js'):
+        mark=hashlib.sha256((docs/name).read_bytes()).hexdigest()[:8]
+        html=re.sub(rf'((?:href|src)="/?{re.escape(name)})(?:\?v=\w+)?"',rf'\1?v={mark}"',html)
+    return html
+for path in docs.glob('*.html'):
+    page=path.read_text()
+    if stamp(page)!=page:path.write_text(stamp(page))
 
 if '--preview' in sys.argv:
     # The offline file shares the same views and query logic as the separate pages.
