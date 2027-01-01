@@ -132,3 +132,17 @@ tbody .number{min-width:20px}.pager{flex-direction:column}
 @media(max-width:720px){.questions section{display:block;padding:20px 0}.questions h2{margin-top:6px}.framework-nav a{padding-block:6px}}
 @media(max-width:720px){.layer>summary{grid-template-columns:20px minmax(0,1fr)}.total{grid-column:2}.layer .topic,.layer>.source-link{margin-left:0}}
 @media print{#browse,.layer>.source-link{display:none}:is(.layer,.topic)::details-content{display:block;content-visibility:visible}.topic{break-inside:avoid}}
+
+/* Ends of concept pages */
+.evidence summary+p{padding-top:6px}
+.evidence details p{font:clamp(18px,1.55vw,20px)/1.53 var(--serif);margin:0 0 1em}
+.evidence h3{font:600 16px/1.5 var(--sans);margin:22px 0 10px}
+.pager small{display:block;color:#494943;font-size:14px;font-weight:500}
+.pager a[rel=next]:last-child{text-align:right}
+.related{max-width:730px;margin-top:46px;border-top:1px solid var(--ink)}
+.related h2{margin:24px 0 8px;font-size:clamp(26px,3vw,34px)}
+.related ul{list-style:none;margin:0;padding:0}
+.related li{margin:0;padding:0;border-top:1px solid var(--rule)}
+.related li:first-child{border-top:0}
+.related a{display:block;padding:12px 0;font:600 18px/1.42 var(--sans)}
+@media(max-width:720px){.pager a[rel=next]:last-child{text-align:left}}

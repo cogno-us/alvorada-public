@@ -107,3 +107,14 @@ h2,h3{break-after:avoid}
 @media(max-width:930px){.facets,.facets.extra{grid-template-columns:repeat(2,minmax(0,1fr))}.find{flex-wrap:wrap}.find input{width:100%}}
 @media(max-width:600px){.facets,.facets.extra{gap:12px}.facets select{padding:10px 4px}.info dl{grid-template-columns:1fr;gap:3px}.info dd{margin-bottom:10px}.entry .number small,.entry .dates small{display:block;margin:3px 0}.story table{font-size:13px}.story td,.story th{padding:9px 5px}}
 @media print{.controls,.info{display:none}.report{max-width:none}.story h2:has(span):nth-of-type(4){break-before:auto}.entry{break-inside:avoid}}
+
+/* Main filters and the section list on case pages */
+.facets:not(.extra){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:600px){.facets:not(.extra){grid-template-columns:repeat(2,minmax(0,1fr))}.facets:not(.extra) label:first-child{grid-column:1/-1}}
+.contents{margin:0 0 34px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.contents h2{margin:0 0 4px;font:600 15px/1.5 var(--sans);letter-spacing:0}
+.contents ul{display:flex;flex-wrap:wrap;gap:0 24px;list-style:none;margin:0;padding:0}
+.contents li{margin:0;padding:0}
+.contents a{display:block;padding:8px 0;font:500 16px/1.5 var(--sans);text-underline-offset:4px}
+.report h2{scroll-margin-top:24px}
+@media print{.contents{display:none}}
