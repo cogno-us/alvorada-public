@@ -10,7 +10,7 @@ docs = root / "docs"
 layout = Template((root/"templates/case.html").read_text())
 from datetime import date
 from urllib.parse import urlencode
-import json
+import json, hashlib
 from collections import Counter
 vocab=yaml.safe_load((root/'taxonomy.yaml').read_text())
 # Case information links filter the list by these.
@@ -123,7 +123,7 @@ for m in records:
 rows=[row for _,row in sorted(rows,key=lambda r:r[0],reverse=True)]
 intro="Documented accounts of AI in use, with timelines, evidence and original sources."
 counts=Counter(v for m in records for v in m['topics'])
-topics=''.join(f'<a class="chip" href="cases.html?{urlencode(dict(topics=v))}">{esc(v)} {n}</a>' for v,n in sorted(counts.items(),key=lambda x:(-x[1],x[0])))
+topics=''.join(f'<a class="chip" href="cases.html?{urlencode(dict(topics=v))}"><span>{esc(v)}</span> <span>{n}</span></a>' for v,n in sorted(counts.items(),key=lambda x:(-x[1],x[0])))
 registry=f"""<div class="directory page"><h1>Cases</h1><p class="deck">{intro}</p>
 <div class="intro"><div class="find"><label for="find">Search all {len(rows)} cases</label><input type="search" id="find" placeholder="Try verification, legal or Anthropic">
 <output for="find" aria-live="polite">{len(rows)} cases, newest event first</output><nav class="chips" id="topics" aria-label="Filter by governance topic">{topics}</nav><div class="chips chosen"></div></div></div>
@@ -139,6 +139,16 @@ sitemap=docs/'sitemap.xml'
 xml=re.sub(r'<url><loc>https://alvorada-ai\.org/(?:cases|AC-\d+)\.html</loc></url>','',sitemap.read_text())
 urls=''.join(f'<url><loc>https://alvorada-ai.org/{name}</loc></url>' for name in pages)
 sitemap.write_text(xml.replace('</urlset>',urls+'</urlset>'))
+
+# Put a fingerprint of each shared file in its links, so a browser never pairs a new page with an old stylesheet.
+def stamp(html):
+    for name in ('site.css','registry.js'):
+        mark=hashlib.sha256((docs/name).read_bytes()).hexdigest()[:8]
+        html=re.sub(rf'((?:href|src)="/?{re.escape(name)})(?:\?v=\w+)?"',rf'\1?v={mark}"',html)
+    return html
+for path in docs.glob('*.html'):
+    page=path.read_text()
+    if stamp(page)!=page:path.write_text(stamp(page))
 
 if '--preview' in sys.argv:
     # The offline file shares the same views and query logic as the separate pages.

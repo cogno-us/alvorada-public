@@ -4,7 +4,7 @@
 
 This repository publishes the Alvorada landing page. GitHub Pages serves the docs directory on main. Edit the HTML and CSS directly. There is no database or automatic import of research drafts, and only the case pages have a build step.
 
-All pages share one stylesheet, `docs/site.css`. Case pages and the case list are generated: edit `cases/*.md` or `templates/case.html`, then run `build.py`.
+All pages share one stylesheet, `docs/site.css`. Case pages and the case list are generated: edit `cases/*.md` or `templates/case.html`, then run `build.py`. Also run `build.py` after any change to `site.css` or `registry.js`: it updates the version in every page's links, so that browsers load the page and its styles together.
 
 ## Design rules
 
@@ -29,12 +29,12 @@ Search boxes use 16 px so that phones do not zoom in.
 
 | Layer | Color |
 | --- | --- |
-| Descriptive | Blue `#1550a8` |
-| Explanatory | Yellow `#f2b705`, with black text |
-| Normative | Red `#c8321f` |
-| Prescriptive | Green `#0b6b4f` |
+| Descriptive | Blue `#2f5d9c` |
+| Explanatory | Yellow `#e3b341`, with black text |
+| Normative | Red `#b8453a` |
+| Prescriptive | Green `#2f6e59` |
 
-**Chips.** A chip names a category. Colored chips are layers. Black, gray and light chips rate evidence on the Research page. Outlined chips are case facts, and selecting one filters the cases.
+**Chips.** A chip names a category. Layer and rating chips are 100 px wide and case chips 184 px, so they line up in columns. Colored chips are layers. Black, gray and light chips rate evidence on the Research page. Outlined chips are case facts, and selecting one filters the cases.
 
 Only the four questions in the Framework Index fold. Everything else is open.
 
