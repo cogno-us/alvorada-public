@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvorada style guide specimens</title>
+<!-- Uses the site's own stylesheet. render.py turns each .shot below into a picture for STYLEGUIDE.md. -->
+<link rel="stylesheet" href="../docs/site.css">
+<style>
+.shot{width:1240px;padding:28px 20px 32px;background:var(--paper)}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.swatches div>i{display:block;height:88px;margin-bottom:10px}
+.line{border:1px solid var(--rule)}
+.specimen{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule)}
+.specimen>:first-child{grid-column:1/4}.specimen>:last-child{grid-column:4/-1}
+.cols{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px}
+.cols b{background:#e2ddd1;text-align:center;font-size:13px;line-height:28px;font-weight:400}
+.cols p{padding-top:12px}
+.chiprow{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;padding:14px 0;border-top:1px solid var(--rule)}
+.chiprow>:first-child{grid-column:1/4}.chiprow>:last-child{grid-column:4/-1;align-content:start}
+.inline{display:flex;align-items:flex-start;gap:6px;flex-wrap:wrap}
+</style></head><body>
+
+<section class="shot" id="color">
+<div class="swatches">
+<div><i style="background:var(--descriptive)"></i><h3>Descriptive</h3><p class="note">#2f5d9c, white text, 6.6:1</p></div>
+<div><i style="background:var(--explanatory)"></i><h3>Explanatory</h3><p class="note">#e3b341, black text, 9.7:1</p></div>
+<div><i style="background:var(--normative)"></i><h3>Normative</h3><p class="note">#b8453a, white text, 5.3:1</p></div>
+<div><i style="background:var(--prescriptive)"></i><h3>Prescriptive</h3><p class="note">#2f6e59, white text, 6.0:1</p></div>
+</div>
+<div class="swatches" style="margin-top:32px">
+<div><i style="background:var(--ink)"></i><h3>Ink</h3><p class="note">#0f1113, text and main lines</p></div>
+<div><i style="background:var(--gray)"></i><h3>Gray</h3><p class="note">#5b5e63, notes</p></div>
+<div><i style="background:var(--rule)"></i><h3>Rule</h3><p class="note">#cdc9bd, light lines</p></div>
+<div><i class="line" style="background:var(--paper)"></i><h3>Paper</h3><p class="note">#f3f1ec, background</p></div>
+</div></section>
+
+<section class="shot" id="type">
+<div class="specimen"><p class="note">Title, 40 / 44, semibold</p><h1>Who can put things right?</h1></div>
+<div class="specimen"><p class="note">Group heading, 26 / 32, semibold</p><h2 class="group">What happened?</h2></div>
+<div class="specimen"><p class="note">Introduction, 20 / 28, regular</p><p class="deck" style="margin:0">How much do we know about the effects of artificial intelligence?</p></div>
+<div class="specimen"><p class="note">Section heading, 20 / 24, semibold</p><h2>What determines the ceiling?</h2></div>
+<div class="specimen"><p class="note">Item heading, 15 / 24, semibold</p><h3>Authority Drift</h3></div>
+<div class="specimen"><p class="note">Text, 15 / 24, regular</p><p>Operations can continue while the institution loses its ability to correct what it does. <a href="#type">This is a link</a>.</p></div>
+<div class="specimen"><p class="note">Note, 13 / 20, regular, gray</p><p class="note">Evidence through 8 June 2026</p></div>
+</section>
+
+<section class="shot" id="grid">
+<div class="cols"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b>10</b><b>11</b><b>12</b></div>
+<div class="cols"><div style="grid-column:1/4"><p><strong>Columns 1–3</strong><br>Headings, the layer chip, the logo</p></div><div style="grid-column:4/10"><p><strong>Columns 4–9</strong><br>The introduction, reading text, tables and search. The menu starts on this line too.</p></div><div style="grid-column:10/13"><p><strong>Columns 10–12</strong><br>Related reading, sources, case facts</p></div></div>
+</section>
+
+<section class="shot" id="chips">
+<div class="chiprow"><div><h3>Layer</h3><p class="note">100 px, color, centered</p></div><div class="inline"><span class="chip descriptive">Descriptive</span><span class="chip explanatory">Explanatory</span><span class="chip normative">Normative</span><span class="chip prescriptive">Prescriptive</span></div></div>
+<div class="chiprow"><div><h3>Evidence rating</h3><p class="note">100 px, tone, left-aligned</p></div><div class="inline"><span class="chip strong">Strong</span><span class="chip moderate">Moderate</span><span class="chip emerging">Emerging</span><span class="chip open">Open</span><span class="chip principle">Principle</span></div></div>
+<div class="chiprow"><div><h3>Case fact</h3><p class="note">184 px, outline, left-aligned</p></div><div class="chips" style="grid-template-columns:repeat(3,184px)"><a class="chip" href="#chips">Delegation</a><a class="chip" href="#chips" aria-current="true">Human oversight</a><a class="chip" href="#chips"><span>Verification</span> <span>11</span></a></div></div>
+</section>
+
+<section class="shot" id="title-block"><article class="page"><h1>Governability Ceiling</h1><div class="label"><span class="chip descriptive">Descriptive</span> Concept 6 of 7</div><p class="deck">An institution can possess the technical capacity to undertake considerably more activity than it can responsibly govern.</p></article></section>
+
+<section class="shot" id="four-questions"><div class="cells four" style="margin:0">
+<div class="descriptive"><span class="chip descriptive">Descriptive</span><h3>What happened?</h3><p>Compare the appeal letter with the payment record.</p></div>
+<div class="explanatory"><span class="chip explanatory">Explanatory</span><h3>Why did it happen?</h3><p>Perhaps a supplier’s system copied the old figure back overnight.</p></div>
+<div class="normative"><span class="chip normative">Normative</span><h3>What should you be able to expect?</h3><p>Should you have to prove the same mistake twice?</p></div>
+<div class="prescriptive"><span class="chip prescriptive">Prescriptive</span><h3>What should the office do?</h3><p>Give someone the authority to fix it at the source.</p></div></div></section>
+
+<section class="shot" id="index-rows"><details class="layer" open><summary style="border-color:var(--explanatory)"><div><h2 class="group"><span class="ask">Why did it happen?</span> <span class="kind">Explanatory</span></h2> <span class="total">36 concepts</span></div></summary>
+<div class="rows" style="padding:0"><div class="row head note"><h3>Concept</h3><p>What to do</p><p>Second question</p><span>Its layer</span></div>
+<div class="row"><h3>Borrowed trust</h3><p>Test whether an intermediary’s credibility transfers to an unverified service.</p><p>What responsibility follows from the endorsement?</p><span class="chip normative">Normative</span></div>
+<div class="row"><h3><a href="#index-rows">Governability Paradox</a></h3><p>Test how a common driver can raise demand for protection while weakening its support.</p><p>Did demand and pressure on safeguards actually rise together?</p><span class="chip descriptive">Descriptive</span></div></div></details></section>
+
+<section class="shot" id="case-entry"><article class="entry" style="border-top:1px solid var(--ink)"><div><h2><a href="#case-entry">Project Glasswing’s first six weeks</a></h2><p class="note">April 2026<br>Deployment<br>Technology</p></div><p>Six weeks after Anthropic launched Project Glasswing, some open-source software maintainers had asked the company to slow down. They needed more time to design fixes for the security flaws it had already reported to them.</p><div class="chips"><a class="chip" href="#case-entry">Operational capacity</a><a class="chip" href="#case-entry">Human oversight</a><a class="chip" href="#case-entry">Verification</a><a class="chip" href="#case-entry">Correction and remedy</a></div></article></section>
+</body></html>
