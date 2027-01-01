@@ -25,6 +25,7 @@ function init(){
     d.index=[el.textContent,...Object.values(d).flat()].join(' ').toLowerCase();
     return {el,d};
   });
+  const facet=a=>[...new URLSearchParams(a.getAttribute('href').split('?')[1])];
   let filters=new URLSearchParams(); // Set by the links in a case's information panel
   function update(save=true){
     const params=new URLSearchParams(filters);
@@ -33,9 +34,14 @@ function init(){
     if(!offline)for(const a of all('.entry h2 a'))a.href=a.getAttribute('href').split('?')[0]+query;
     if(save){try{history.replaceState(null,'',base+query)}catch{}}
     trail(base+query,params.size>0);
-    $('.chosen').replaceChildren(...[...filters].map(([key,value])=>{
+    // Topic chips stay in place and turn black. Other filters come from case pages and get a chip of their own.
+    for(const a of all('.directory a.chip')){
+      const on=facet(a).every(([key,value])=>filters.get(key)===value);
+      on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
+    }
+    $('.chosen').replaceChildren(...[...filters].filter(([key])=>key!=='topics').map(([key,value])=>{
       const b=document.createElement('button');
-      b.type='button';b.textContent='Clear '+names[key].toLowerCase()+': '+value;
+      b.type='button';b.className='chip strong';b.textContent=value+' ×';b.setAttribute('aria-label','Clear '+names[key].toLowerCase()+': '+value);
       b.onclick=()=>{filters.delete(key);update();box.focus()};
       return b;
     }));
@@ -60,6 +66,13 @@ function init(){
     if(target?.matches('li'))target.scrollIntoView();else window.scrollTo(0,0);
   }
   box.oninput=()=>update();
+  $('.directory').addEventListener('click',event=>{
+    const a=event.target.closest('a.chip');
+    if(!a||event.metaKey||event.ctrlKey||event.shiftKey)return;
+    event.preventDefault();
+    for(const [key,value] of facet(a))filters.get(key)===value?filters.delete(key):filters.set(key,value);
+    update();
+  });
   if(offline){window.addEventListener('hashchange',route);route()}
   else{restore(location.search);window.addEventListener('pageshow',()=>restore(location.search))}
 }

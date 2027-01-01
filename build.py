@@ -11,6 +11,7 @@ layout = Template((root/"templates/case.html").read_text())
 from datetime import date
 from urllib.parse import urlencode
 import json
+from collections import Counter
 vocab=yaml.safe_load((root/'taxonomy.yaml').read_text())
 # Case information links filter the list by these.
 facets=dict(type="Case type",sectors="Sector",applications="Application",topics="Governance topic",organizations="Organization",technologies="Technology",geography="Geography",evidence="Evidence basis",year="Event year",status="Case status")
@@ -82,10 +83,10 @@ for m in records:
         related[target][key]={'Follow-up':'Precedent','Precedent':'Follow-up'}.get(rel,rel)
 
 def facet_links(m,k):
-    return ' · '.join(f'<a href="cases.html?{urlencode({k:v})}">{esc(v)}</a>' for v in m[k])
+    return ''.join(f'<a class="chip" href="cases.html?{urlencode({k:v})}">{esc(v)}</a>' for v in m[k])
 
 def profile(m):
-    pairs=[(label,facet_links(m,k)) for k,label in facets.items() if k!='year']
+    pairs=[(label,'<div class="chips">'+facet_links(m,k)+'</div>') for k,label in facets.items() if k!='year']
     pairs.extend((label,when(m[field])) for label,field in [('Event start','event_start'),('Evidence through','evidence_through'),('Last reviewed','last_reviewed'),('Last revised','last_revised')])
     for target,rel in related[m['id']].items():
         pairs.append((rel,f'<a href="{target}.html">{target} · {by_id[target]["title"]}</a>'))
@@ -108,8 +109,8 @@ for m in records:
     data.update(id=key,start=event[:7] if event[:7] in partial else event,updated=m['last_revised'],text=m['title']+' '+m['search']+' '+m['subtitle'])
     rows.append((data['start'],f"""<article class="entry" data-record="{esc(json.dumps(data,ensure_ascii=False))}">
     <div><h2><a href="{filename}">{m['title']}</a></h2><p class="note">{when(m['event_start'][:7])}<br>{kind}<br>{esc(m['sectors'][0])}</p></div>
-    <div><p>{excerpt}</p><p class="note">{', '.join(map(esc,m['topics']))}</p></div></article>"""))
-    content=f"""<article class="report">
+    <p>{excerpt}</p><div class="chips">{facet_links(m,'topics')}</div></article>"""))
+    content=f"""<article class="report page">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a class="case-path" href="cases.html">Cases</a></li><li><span aria-current="page">{key}</span></li></ol></nav>
     <h1>{m['title']}</h1><p class="deck">{m['subtitle']}</p>
     <p class="meta">Evidence through {day}. Revised {when(m['last_revised'])}, v{m['version']}.</p>
@@ -121,9 +122,11 @@ for m in records:
 # Newest event first. Equal dates keep the order of their IDs.
 rows=[row for _,row in sorted(rows,key=lambda r:r[0],reverse=True)]
 intro="Documented accounts of AI in use, with timelines, evidence and original sources."
-registry=f"""<div class="directory"><div class="finder"><div><h1>Cases</h1><p class="deck">{intro}</p></div>
-<div class="find"><label for="find">Search all {len(rows)} cases</label><input type="search" id="find" placeholder="Try verification, legal or Anthropic">
-<output for="find" aria-live="polite">{len(rows)} cases, newest event first</output><div class="chosen"></div></div></div>
+counts=Counter(v for m in records for v in m['topics'])
+topics=''.join(f'<a class="chip" href="cases.html?{urlencode(dict(topics=v))}">{esc(v)} {n}</a>' for v,n in sorted(counts.items(),key=lambda x:(-x[1],x[0])))
+registry=f"""<div class="directory page"><h1>Cases</h1><p class="deck">{intro}</p>
+<div class="intro"><div class="find"><label for="find">Search all {len(rows)} cases</label><input type="search" id="find" placeholder="Try verification, legal or Anthropic">
+<output for="find" aria-live="polite">{len(rows)} cases, newest event first</output><nav class="chips" id="topics" aria-label="Filter by governance topic">{topics}</nav><div class="chips chosen"></div></div></div>
 <div id="entries">{''.join(rows)}</div>
 <p id="empty" hidden>No cases match. Try fewer or different words.</p></div>"""
 js=(docs/'registry.js').read_text()

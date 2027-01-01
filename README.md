@@ -6,21 +6,35 @@ This repository publishes the Alvorada landing page. GitHub Pages serves the doc
 
 All pages share one stylesheet, `docs/site.css`. Case pages and the case list are generated: edit `cases/*.md` or `templates/case.html`, then run `build.py`.
 
-## Type rules
+## Design rules
 
-Everything is set in Inter, in two weights. Do not add a size, a weight, italics or capitals for style.
+**Grid.** Every page uses the same twelve columns. Headings sit in columns 1–3, reading text in 4–9 and notes in 10–12. Below 960 px everything becomes one column. Text is set flush left. Use white space and lines to separate things, not boxes or shadows: a black line starts a part and a light line separates items.
+
+**Type.** Inter, flush left. Do not add a size, italics or capitals for style.
 
 | Style | Size / line height | Weight | Used for |
 | --- | --- | --- | --- |
-| Title | 32 / 40 (26 / 32 on phones) | 600 | The page name, once per page |
-| Group heading | 26 / 34 (20 / 28 on phones) | 600 | The four questions in the Framework Index; main headings on The Argument and Research, which have three levels |
-| Introduction | 20 / 30 | 400 | One statement under the title |
-| Section heading | 20 / 28 | 600 | Each part of a page |
-| Item heading | 15 / 24 | 600 | Names, questions, table rows, definitions |
-| Text | 15 / 24 | 400 | All reading and menus; lines stop at 640 px |
-| Note | 13 / 20 | 400, gray | Dates, sources, counts, labels |
+| Title | 40 / 44 (30 / 34 on phones) | 600 | The page name, once per page |
+| Group heading | 26 / 32 (22 / 28 on phones) | 600 | The four questions in the Framework Index; main headings on The Argument and Research |
+| Introduction | 20 / 28 | 400 | One statement under the title |
+| Section heading | 20 / 24 | 600 | Each part of a page, each question, each case |
+| Item heading | 15 / 24 | 600 | Names, table rows, definitions |
+| Text | 15 / 24 | 400 | All reading and menus |
+| Note | 13 / 20 | 400, gray | Dates, sources, counts |
+| Chip | 13 / 18 | 500 | Categories only |
 
-Search boxes use 16 px so that phones do not zoom in. Blue and underlined means a link. Ochre marks the current menu item. A black line starts a part of a page and a light line separates items.
+Search boxes use 16 px so that phones do not zoom in.
+
+**Color.** Color always means a layer of the framework, and always comes with the layer's name. Everything else is black, gray or paper. Underlined means a link.
+
+| Layer | Color |
+| --- | --- |
+| Descriptive | Blue `#1550a8` |
+| Explanatory | Yellow `#f2b705`, with black text |
+| Normative | Red `#c8321f` |
+| Prescriptive | Green `#0b6b4f` |
+
+**Chips.** A chip names a category. Colored chips are layers. Black, gray and light chips rate evidence on the Research page. Outlined chips are case facts, and selecting one filters the cases.
 
 Only the four questions in the Framework Index fold. Everything else is open.
 
