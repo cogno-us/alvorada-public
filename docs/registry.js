@@ -26,6 +26,10 @@ function init(){
       a.href='cases.html'+location.search;
       a.textContent='← Back to results';
     }
+    if(location.search)for(const a of all('.case-path')){
+      a.href='cases.html'+location.search;
+      a.textContent='Cases (your results)';
+    }
     return;
   }
   const box=$('.find input'), order=$('#sort'), fields=all('[data-key]'), list=$('#entries');
@@ -47,6 +51,10 @@ function init(){
     for(const link of all('.back')){
       link.href=path;
       link.textContent=params.size?'← Back to results':'← All cases';
+    }
+    for(const link of all('.case-path')){
+      link.href=path;
+      link.textContent=params.size?'Cases (your results)':'Cases';
     }
     const badges=$('.chosen');
     badges.replaceChildren();
