@@ -29,12 +29,12 @@ Search boxes use 16 px so that phones do not zoom in.
 
 | Layer | Color |
 | --- | --- |
-| Descriptive | Blue `#1550a8` |
-| Explanatory | Yellow `#f2b705`, with black text |
-| Normative | Red `#c8321f` |
-| Prescriptive | Green `#0b6b4f` |
+| Descriptive | Blue `#2f5d9c` |
+| Explanatory | Yellow `#e3b341`, with black text |
+| Normative | Red `#b8453a` |
+| Prescriptive | Green `#2f6e59` |
 
-**Chips.** A chip names a category. Colored chips are layers. Black, gray and light chips rate evidence on the Research page. Outlined chips are case facts, and selecting one filters the cases.
+**Chips.** A chip names a category. Layer and rating chips are 100 px wide and case chips 184 px, so they line up in columns. Colored chips are layers. Black, gray and light chips rate evidence on the Research page. Outlined chips are case facts, and selecting one filters the cases.
 
 Only the four questions in the Framework Index fold. Everything else is open.
 

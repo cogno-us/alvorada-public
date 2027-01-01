@@ -123,7 +123,7 @@ for m in records:
 rows=[row for _,row in sorted(rows,key=lambda r:r[0],reverse=True)]
 intro="Documented accounts of AI in use, with timelines, evidence and original sources."
 counts=Counter(v for m in records for v in m['topics'])
-topics=''.join(f'<a class="chip" href="cases.html?{urlencode(dict(topics=v))}">{esc(v)} {n}</a>' for v,n in sorted(counts.items(),key=lambda x:(-x[1],x[0])))
+topics=''.join(f'<a class="chip" href="cases.html?{urlencode(dict(topics=v))}"><span>{esc(v)}</span> <span>{n}</span></a>' for v,n in sorted(counts.items(),key=lambda x:(-x[1],x[0])))
 registry=f"""<div class="directory page"><h1>Cases</h1><p class="deck">{intro}</p>
 <div class="intro"><div class="find"><label for="find">Search all {len(rows)} cases</label><input type="search" id="find" placeholder="Try verification, legal or Anthropic">
 <output for="find" aria-live="polite">{len(rows)} cases, newest event first</output><nav class="chips" id="topics" aria-label="Filter by governance topic">{topics}</nav><div class="chips chosen"></div></div></div>
