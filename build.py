@@ -114,7 +114,8 @@ for m in records:
     <a class="read" href="{filename}">Read case <span aria-hidden="true">→</span></a></div>
     <div class="dates">{org}<small>Evidence through {day}</small><small>{esc(m['status'][0])}</small></div></article>""")
     content=f"""<article class="report">
-    <div class="tools"><a href="cases.html" class="back">← All cases</a><button onclick="window.print()">Print / Save PDF</button></div>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a class="case-path" href="cases.html">Cases</a></li><li><span aria-current="page">{key}</span></li></ol></nav>
+    <div class="tools"><button onclick="window.print()">Print / Save PDF</button></div>
     <div class="eyebrow">{key} &nbsp; · &nbsp; {kind} &nbsp; · &nbsp; {esc(m['sectors'][0])}</div>
     <h1>{m['title']}</h1><p class="deck">{m['subtitle']}</p>
     <div class="meta">Evidence through {day} &nbsp; · &nbsp; Revised {when(m['last_revised'])} &nbsp; · &nbsp; v{m['version']}</div>
@@ -143,7 +144,7 @@ pages['cases.html']=('Case registry',intro,registry+'<script src="registry.js" d
 for name,(title,description,content) in pages.items():
     if name!='cases.html':
         content+='<script src="registry.js" defer></script>'
-    (docs/name).write_text(layout.substitute(title=title,description=description,content=content))
+    (docs/name).write_text(layout.substitute(title=title,description=description,content=content,current='page' if name=='cases.html' else 'location'))
 sitemap=docs/'sitemap.xml'
 xml=re.sub(r'<url><loc>https://alvorada-ai\.org/(?:cases|AC-\d+)\.html</loc></url>','',sitemap.read_text())
 urls=''.join(f'<url><loc>https://alvorada-ai.org/{name}</loc></url>' for name in pages)
@@ -156,9 +157,12 @@ if '--preview' in sys.argv:
         if name=='cases.html':continue
         content=re.sub(r'<(h[23]) id="([^"]+)">', r'<\1 class="\2">',content)
         sections+=f'<section id="{name}">{content}</section>'
-    html=layout.substitute(title='Case registry',description=intro,content='<section id="cases.html">'+registry+'</section>'+sections)
-    for css in ['homepage','cases']:
+    html=layout.substitute(title='Case registry',description=intro,current='page',content='<section id="cases.html">'+registry+'</section>'+sections)
+    for css in ['homepage','cases','nav']:
         html=html.replace(f'<link rel="stylesheet" href="{css}.css">','<style>'+(docs/(css+'.css')).read_text()+'</style>')
+    html=html.replace('<script src="nav.js"></script>','<script>'+(docs/'nav.js').read_text()+'</script>')
+    # Hash links switch views in this file, so the skip link is left out.
+    html=html.replace('<a class="skip" href="#main">Skip to content</a>\n','')
     html=re.sub(r'href="(cases|AC-\d+)\.html',r'href="#\1.html',html)
     html=re.sub(r'href="(\./|[a-z]+\.html)"',r'href="https://alvorada-ai.org/\1"',html)
     html=html.replace('</head>','<noscript><style>.controls,.tools button{display:none}</style></noscript></head>')
