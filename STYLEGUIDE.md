@@ -141,7 +141,7 @@ On a concept page, the statement of limits under "Research foundations" stays fi
 
 - Below 960 px, everything becomes one column in reading order, and notes follow the text.
 - Below 600 px, titles shrink and case chips sit in two equal columns.
-- The six menu links are always visible. There is no menu button.
+- All menu links are always visible. There is no menu button.
 - Nothing scrolls sideways, down to 320 px.
 
 ## Accessibility
