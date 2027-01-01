@@ -115,7 +115,7 @@ for m in records:
     <h1>{m['title']}</h1><p class="deck">{m['subtitle']}</p>
     <p class="meta">Evidence through {day}. Revised {when(m['last_revised'])}, v{m['version']}.</p>
     <div class="columns"><div class="column"><div class="story">{m['body']}</div>
-    <a class="back" href="cases.html">← All cases</a></div>
+    <a class="back prev" href="cases.html">All cases</a></div>
     <aside class="side" aria-label="About this case">{profile(m)}<button type="button" onclick="window.print()">Print or save as PDF</button></aside></div></article>"""
     pages[filename]=(m['title'],excerpt,content)
 
