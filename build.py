@@ -117,7 +117,7 @@ for m in records:
     <div class="columns"><div class="column"><div class="story">{m['body']}</div>
     <a class="back prev" href="cases.html">All cases</a></div>
     <aside class="side" aria-label="About this case">{profile(m)}<button type="button" onclick="window.print()">Print or save as PDF</button></aside></div></article>"""
-    pages[filename]=(m['title'],excerpt,content)
+    pages[filename]=(m['title'],m['subtitle'],content)
 
 # Newest event first. Equal dates keep the order of their IDs.
 rows=[row for _,row in sorted(rows,key=lambda r:r[0],reverse=True)]
@@ -135,10 +135,28 @@ for name,(title,description,content) in pages.items():
     if name!='cases.html':
         content+='<script src="registry.js" defer></script>'
     (docs/name).write_text(layout.substitute(title=title,description=description,content=content,current='page' if name=='cases.html' else 'location'))
-sitemap=docs/'sitemap.xml'
-xml=re.sub(r'<url><loc>https://alvorada-ai\.org/(?:cases|AC-\d+)\.html</loc></url>','',sitemap.read_text())
-urls=''.join(f'<url><loc>https://alvorada-ai.org/{name}</loc></url>' for name in pages)
-sitemap.write_text(xml.replace('</urlset>',urls+'</urlset>'))
+
+# The homepage shows the three newest cases.
+newest=sorted(records,key=lambda m:m['event_start'],reverse=True)[:3]
+cells=''.join(f'<div><p class="note">{when(m["event_start"][:7])}</p><h3><a href="{m["id"]}.html">{m["title"]}</a></h3><p>{m["subtitle"]}</p></div>\n' for m in newest)
+home=docs/'index.html'
+home.write_text(re.sub(r'(<!-- newest cases.*?-->\n).*?(<!-- end -->)',lambda x:x[1]+'<div class="cells">\n'+cells+'</div>\n'+x[2],home.read_text(),flags=re.S))
+
+# Every page gets an icon, and every page that search engines may list gets an address and a link preview.
+site='https://alvorada-ai.org/'
+listed=[]
+for path in sorted(docs.glob('*.html')):
+    page=re.sub(r'<!-- shared -->.*?<!-- end shared -->\n','',path.read_text(),flags=re.S)
+    lines=['<link rel="icon" href="/icon.svg" type="image/svg+xml">','<link rel="apple-touch-icon" href="/icon.png">']
+    if 'content="noindex"' not in page:
+        url=site+('' if path.name=='index.html' else path.name)
+        listed.append(url)
+        title=re.search('<title>(.*?)</title>',page)[1]
+        about=re.search('<meta name="description" content="(.*?)">',page)[1]
+        kind='website' if path.name=='index.html' else 'article'
+        lines+=[f'<link rel="canonical" href="{url}">','<meta property="og:site_name" content="Alvorada">',f'<meta property="og:type" content="{kind}">',f'<meta property="og:url" content="{url}">',f'<meta property="og:title" content="{title.removesuffix(" | Alvorada")}">',f'<meta property="og:description" content="{about}">',f'<meta property="og:image" content="{site}preview.png">','<meta property="og:image:width" content="1200">','<meta property="og:image:height" content="630">','<meta property="og:image:alt" content="Alvorada, a research program on AI and institutional power">','<meta name="twitter:card" content="summary_large_image">']
+    path.write_text(page.replace('<link rel="stylesheet"','<!-- shared -->'+'\n'.join(lines)+'<!-- end shared -->\n<link rel="stylesheet"',1))
+(docs/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{url}</loc></url>\n' for url in listed)+'</urlset>\n')
 
 # Put a fingerprint of each shared file in its links, so a browser never pairs a new page with an old stylesheet.
 def stamp(html):

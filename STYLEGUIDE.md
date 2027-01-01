@@ -135,9 +135,16 @@ A chip names a category. It is never a button for doing something, and never a d
 | Home, The Framework | Headings | Text and lists | Lists may continue |
 | Concept | Section headings | The discussion, research background and references | Related concepts, related case, next concept |
 | Case | Section headings | The account, references and revision history | Case information |
+| The Argument | The claim | One or two sentences | The rating, linked to its evidence |
 | Research | The claim and its rating | The evidence | Related concepts, cases and references |
 | Framework Index | Concept | What to do | Second question and its layer |
 | Cases | Title, date, type and sector | Summary | Topics |
+
+**Names.** Write each concept exactly as its page title does, such as Authority Drift and Delegation Slope. End browser titles with "| Alvorada".
+
+**Footer.** Every page states that AI is used throughout the site and gives the contact address.
+
+**Menu.** A section joins the menu when it has something to read. Articles and Tools are ready but stay out of the menu and search results until then.
 
 On a concept page, the statement of limits under "Research foundations" stays first and visible. It tells readers how firm the claim is.
 
